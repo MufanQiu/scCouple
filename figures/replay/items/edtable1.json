@@ -1,0 +1,24 @@
+{
+ "item": "Extended Data Table 1",
+ "page": "edtable1.pdf",
+ "output": "out/edR/panels/edt1_v1e_w_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "edR/export_edt1_v1b.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/table_edt1_v1e.R",
+   "kind": "panel"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edR/panels/edt1_v1e_w"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools.",
+ "gate_note": "No row fails. 56 rows of data/edR/edt1_v1b_checks.csv read 'skipped': the export's gates against an earlier typeset draft of the table (CW_DRAFTS, not published), which compared the numbers the export computes from values.json with the numbers that draft printed. Those numbers are checked by table_edt1_v1e.R (every drawn number against values.json) and by the replay's comparison of words and printed numbers with the reference page; the 32 gates of the export on values.json alone run."
+}

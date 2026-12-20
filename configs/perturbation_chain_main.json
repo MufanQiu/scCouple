@@ -1,0 +1,32 @@
+{
+ "name": "main-chain-lambda-1",
+ "note": "The LARRY in vitro main chain: lambda = 1, projection cost in cell-cycle-regressed coordinates. Round 0 is the population-trained model and its label files are reused; only round 2 is sampled. Paths are relative to the work directory ($CW_WORK); {s} is the training seed.",
+ "space": "s2xeX",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "rows": {
+  "round2": {
+   "label": "round 2 (self-coupling, main chain, lambda = 1)",
+   "run": "self_coupling_rounds/W/L1/runs/D1-r2/seed{s}",
+   "export": "self_coupling_rounds/W/L1/exports/D1-r2-s{s}",
+   "labels": "self_coupling_rounds/W/L1/labels/D1-r2-s{s}.npz"
+  },
+  "round0": {
+   "label": "round 0 (population objective)",
+   "run": "fate/W/runs/L-e/seed{s}",
+   "export": "fate/W/exports/L-e-s{s}",
+   "labels": "fate/W/labels/L-e-s{s}.npz"
+  }
+ },
+ "run_rows": [
+  "round2"
+ ],
+ "label_dirs": {
+  "round2": "labels-cuda-cyclefit-L1",
+  "round0": "labels-cuda"
+ },
+ "output_tag": "nc"
+}

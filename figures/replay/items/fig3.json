@@ -1,0 +1,80 @@
+{
+ "item": "Fig. 3",
+ "page": "fig3.pdf",
+ "output": "out/fig3N/page/fig3N_page_v4b_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "fig3R/export_toy_b.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed5.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig3N/panel_b_page1.R",
+   "env": {
+    "B_W": "90.38",
+    "FIG_KEY_BL": "12"
+   },
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "fig3N/panel_c_v5.R",
+   "env": {
+    "C_BW": "3.6919"
+   },
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "replay/make_folders.py",
+   "args": [
+    "out/fig3R/layers"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "fig3R/panel_a_surface_r1.py",
+   "args": [
+    "--stem",
+    "out/fig3R/layers/fig3R_a_surface_r1b",
+    "--w",
+    "80",
+    "--h",
+    "60"
+   ],
+   "env": {
+    "A_SIDE": "1.0",
+    "A_ZOOM": "0.95"
+   },
+   "kind": "export"
+  },
+  {
+   "script": "replay/export_toy_a_strip.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig3N/panel_a_page1.R",
+   "env": {
+    "A_SW": "87.02"
+   },
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "fig3N/page_fig3N_v4b.py",
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/fig3N/page/fig3N_page_v4b"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "773 pixels differ (0.025 %), all in panel c (28.3-140.0 x 97.0-113.9 mm): 28 of the panel's 262 vector shapes (bars and their outlines) have one edge 0.004 pt from the reference's (a right edge, or a bottom on the zero line), a rounding difference of the R graphics device between two runs. Panels a and b show no differing pixel, the surface layer included, and all 127 words sit in the same boxes. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "Two rows fail without stopping, both page-style measures of fig3N/page_fig3N_v4b.py (fig3N_page_v4b_checks.csv): white space over 2.5 mm from ink 39.9 % (the journal's quartiles 23.7-39.2 %) and colourfulness 30.4 (the journal's median 27.8). They describe the look of the page, not a value. No value gate fails; the two comparisons with an earlier version of the page (v3, not drawn) are recorded as skipped."
+}

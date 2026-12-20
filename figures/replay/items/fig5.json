@@ -1,0 +1,153 @@
+{
+ "item": "Fig. 5",
+ "page": "fig5.pdf",
+ "output": "out/fig5N/page/fig5_rowname_v1.pdf",
+ "steps": [
+  {
+   "script": "fig4R/export_fig4R_v2.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed7_v2.py",
+   "kind": "export"
+  },
+  {
+   "script": "replay/copy_inputs.py",
+   "args": [
+    "data/fig4A",
+    "data/fig5N_newchain/fig4A"
+   ],
+   "kind": "copy"
+  },
+  {
+   "script": "fig5N/export_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig5N/export_m5d_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig5N/panel_a_page3.R",
+   "env": {
+    "A_TW": "15.5"
+   },
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "fig5N/panel_b_page2.R",
+   "env": {
+    "B_PW": "24.4533"
+   },
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "fig5N/panel_c_page2.R",
+   "env": {
+    "C_W": "92.403",
+    "BAND_PH": "28.69"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig4R/panel_ablation_v1b.R"
+  },
+  {
+   "script": "fig5N/panel_d_page2.R",
+   "env": {
+    "D_W": "85",
+    "BAND_PH": "28.69"
+   },
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "fig5N/panel_e_page3.R",
+   "env": {
+    "E_W": "90",
+    "BAND_T": "1.4",
+    "BAND_PH": "33"
+   },
+   "kind": "panel",
+   "panel": "e"
+  },
+  {
+   "script": "fig5N/panel_f_v4.R",
+   "env": {
+    "F_W": "87.5",
+    "BAND_T": "1.4",
+    "BAND_PH": "33"
+   },
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "fig5N/page_fig5N_v3.py",
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/fig5N/page/fig5N_page_v3"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "fig4R/panel_ablation_v1b.R",
+   "env": {
+    "ABL_ROWS": "main",
+    "ABL_FACETS": "ig,ed",
+    "ABL_W": "92.402",
+    "BAND_T": "3.905",
+    "BAND_PH": "28.688",
+    "ABL_NAME": "fig4R_ablation_v1b_m5c"
+   },
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "common/text_weight_v2.py",
+   "args": [
+    "out/fig4R/panels",
+    "fig4R_ablation_v1b_m5c",
+    "--out",
+    "out/fig4R/aligned"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/replace_panel.py",
+   "args": [
+    "out/fig5N/page/fig5N_page_v3_aligned_v2.pdf",
+    "c",
+    "out/fig4R/aligned/fig4R_ablation_v1b_m5c_w.pdf",
+    "out/fig5N/page/fig5_ablation.pdf"
+   ],
+   "kind": "in_place",
+   "base": "out/fig5N/page/fig5N_page_v3_aligned_v2.pdf"
+  },
+  {
+   "script": "common/axis_title_edit_20261125_v7.py",
+   "args": [
+    "v1"
+   ],
+   "env": {
+    "CW_JOBS": "fig5"
+   },
+   "kind": "in_place",
+   "base": "out/fig5N/page/fig5_ablation.pdf"
+  },
+  {
+   "script": "replay/edit_rowname_v1.py",
+   "args": [
+    "fig5",
+    "out/fig5N/page/fig5_rowname_v1.pdf"
+   ],
+   "kind": "in_place",
+   "base": "out/fig5N/page/fig5_axis_title_v1.pdf"
+  }
+ ],
+ "pixel_note": "148 pixels differ (0.005 %), at most by 13 levels of 255, at the edges of two bars of panel e: the bottom edge of the WOT (default) bar (126 pixels, 25.9-36.4 mm across, 101.4 mm down) and the right and bottom edges of the grey bar above it (22 pixels, near 85.4 mm across). Each edge lies 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where it lies on a pixel boundary the bar's 0.5-pt rim falls on the next pixel row or column. The same 148 pixels differ at every stage of the chain: the three in-place edits add no differing pixel. No text, other mark or raster differs. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails."
+}

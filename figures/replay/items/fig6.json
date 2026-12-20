@@ -1,0 +1,196 @@
+{
+ "item": "Fig. 6",
+ "page": "fig6.pdf",
+ "output": "out/fig6N/fig6N_v16_on_ef460f1.pdf",
+ "steps": [
+  {
+   "script": "replay/make_folders.py",
+   "args": [
+    "data/fig6N_newchain",
+    "review"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/copy_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/export_kit_v2_newchain.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/export_kit_c_levels_newchain.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/export_kit_markers_newchain.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/export_f_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/panel_a_v3.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "fig6N/panel_markers_v1c.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "fig6N/panel_c_v3.R",
+   "env": {
+    "B_W": "52"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig6N/panel_c_v11.R"
+  },
+  {
+   "script": "fig6N/panel_d_v1d.R",
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig6N/panel_d_v1i.R"
+  },
+  {
+   "script": "fig6N/panel_e_v2.R",
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig5R/panel_clones_v2.R"
+  },
+  {
+   "script": "fig6N/panel_f_v2.R",
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "fig6N/page_fig6N_v4.py",
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/fig6N/page/fig6N_page_v4"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/group_names_pages.py",
+   "args": [
+    "out/fig6N/page",
+    "out/fig6N/groupnames"
+   ],
+   "env": {
+    "CW_JOBS": "fig6"
+   },
+   "kind": "in_place",
+   "base": "out/fig6N/page/fig6N_page_v4_aligned_v2.pdf"
+  },
+  {
+   "script": "fig5R/export_m6e_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig5R/panel_clones_v2.R",
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "common/text_weight_v2.py",
+   "args": [
+    "out/fig5R/panels",
+    "fig5R_clones_v2",
+    "--out",
+    "out/fig5R/aligned"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/replace_panel.py",
+   "args": [
+    "out/fig6N/groupnames/fig6_groupnames.pdf",
+    "e",
+    "out/fig5R/aligned/fig5R_clones_v2_w.pdf",
+    "out/fig6N/page/fig6_values.pdf"
+   ],
+   "kind": "in_place",
+   "base": "out/fig6N/groupnames/fig6_groupnames.pdf"
+  },
+  {
+   "script": "fig6N/panel_c_v11.R",
+   "env": {
+    "C_PW": "37",
+    "C_XB": "-0.41,0.56",
+    "C_YB": "-0.36,0.41",
+    "C_KMAX": "6"
+   },
+   "kind": "panel",
+   "base": "out/fig6N/page/fig6_values.pdf",
+   "panel": "c"
+  },
+  {
+   "script": "fig6N/panel_d_v1g.R",
+   "env": {
+    "C_W": "72.9"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig6N/panel_d_v1i.R"
+  },
+  {
+   "script": "fig6N/page_fig6N_v13.py",
+   "kind": "in_place",
+   "base": "out/fig6N/page/fig6_values.pdf"
+  },
+  {
+   "script": "fig6N/panel_d_v1h.R",
+   "env": {
+    "C_W": "72.9"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig6N/panel_d_v1i.R"
+  },
+  {
+   "script": "fig6N/panel_f_v3.R",
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "fig6N/page_fig6N_v14.py",
+   "kind": "in_place",
+   "base": "out/fig6N/page/fig6_values.pdf"
+  },
+  {
+   "script": "fig6N/export_marker_r331_20261125.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/panel_d_v1i.R",
+   "env": {
+    "C_W": "72.9"
+   },
+   "kind": "panel",
+   "panel": "e"
+  },
+  {
+   "script": "fig6N/page_fig6N_v15.py",
+   "kind": "in_place",
+   "base": "out/fig6N/page/fig6_values.pdf"
+  },
+  {
+   "script": "fig6N/page_fig6N_v16.py",
+   "args": [
+    "replay"
+   ],
+   "kind": "in_place",
+   "base": "out/fig6N/fig6N_v15_on_ef460f1.pdf"
+  }
+ ],
+ "pixel_note": "1,415 pixels differ (0.031 %), 1,407 by 2 levels of 255 and 8 by 1, in four thin clusters along the bottom edges of the four light grey null bands of panel f (x 55.0 to 85.3 and 131.3 to 161.0 mm, y 149.9 to 150.0 and 160.1 to 160.2 mm). Of the page's 7,142 vector shapes, nine have a box that differs: those four bands, whose bottom edge is 0.004 pt higher than the reference's (panel_f_v2.R's coordinates as the R graphics device writes them), the four light grey group rules of f, 0.002 pt higher (group_names.py puts each rule in the middle of the white band under a band), and a white rectangle at x 124.0 to 180.0 mm, y 81.6 to 122.4 mm (the white canvas of the row's right panel, left under the later panels), whose right edge is 0.004 pt further right (white on white, no pixel). Both rasters (a's three maps and a's colour key) are the same as the reference's; every text span has the same text, origin and size; the seven bold group-name spans of f carry the font program's name Arial-BoldMT where the reference has Arial Bold (the subset is made by fontTools; README, 'Changed gates'); the page's font list, Arial Bold Type0, is the same. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails (459 rows in 19 CSV tables). The in-place page scripts v13 to v16 write their checks as JSON (31, 49, 51 and 32 checks, and 30 more of v16 in its work folder), which the replay's gate count does not read; every one passes, and each script stops when one fails. Their checks of the base page now check that the previous step's page is there, and panel_c_v11.R's check of the revision of values.json now records the file it read (README, 'Changed gates'). group_names_pages.py's own check (pixels outside the changed boxes and the other words unchanged) runs and passes."
+}

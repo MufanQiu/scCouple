@@ -1,0 +1,20 @@
+{
+ "addition": "MOSTA, the mouse organogenesis spatiotemporal atlas, added to the further time courses after its download, with the main protocol unchanged",
+ "read_by": "experiments.forecasting.further_time_courses (mosta-prep: stored whole as the design of plan-mosta.json; its path is recorded in the drop-rule decision)",
+ "data": {
+  "source": "STOmicsDB STDS0000058 (Chen et al. 2022, Cell, doi:10.1016/j.cell.2022.04.003)",
+  "sections": {
+   "9.5": "E9.5_E2S1",
+   "10.5": "E10.5_E2S1",
+   "11.5": "E11.5_E1S3",
+   "12.5": "E12.5_E2S1",
+   "13.5": "E13.5_E1S4",
+   "14.5": "E14.5_E1S3",
+   "15.5": "E15.5_E2S1",
+   "16.5": "E16.5_E2S1"
+  },
+  "section_rule": "the smallest bin50 file of each stage, chosen from the file sizes before any content was read",
+  "unit": "bin50 spots (a spot mixes cells); every released bin of each section, as ZESTA uses every released bin of its slices"
+ },
+ "protocol": "the main design's, unchanged: the same audit, corpus check, build and split rules, the same drop rules and thresholds (further_time_courses_design.json), the same models, commands (--dataset paper_native_mosta), learning-rate grid and selection, baselines, PRESCIENT divergence rule, readings and a single read of the test set"
+}

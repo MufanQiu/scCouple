@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sccouple"
+version = "1.0.0"
+description = "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Mufan Qiu" },
+    { name = "Ruichen Zhang" },
+    { name = "Yinuo Xu" },
+    { name = "Konstantinos Tsingas" },
+    { name = "Genhui Zheng" },
+    { name = "Yuhang Chen" },
+    { name = "Ying Ding" },
+    { name = "Qi Long" },
+    { name = "Tianlong Chen" },
+]
+# The exact environment of the paper's runs is pinned in environment/requirements-lock-*.txt; install from those
+# files (environment/ENVIRONMENT.md). The list below only names what the code imports.
+dependencies = [
+    "torch",
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "pot",
+    "geomloss",
+    "anndata",
+    "h5py",
+    "pyarrow",
+    "pyyaml",
+    "threadpoolctl",
+]
+
+[project.optional-dependencies]
+release = ["huggingface_hub", "safetensors", "openpyxl"]
+test = ["pytest"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+# cellworldmodel (under src/) is a namespace package; experiments (at the repository root) is a regular package.
+package-dir = { "cellworldmodel" = "src/cellworldmodel", "experiments" = "experiments" }
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["cellworldmodel", "cellworldmodel.*", "experiments", "experiments.*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["src/cellworldmodel/tests"]
+markers = ["slow: long-running test"]

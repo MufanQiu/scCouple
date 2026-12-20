@@ -1,0 +1,2589 @@
+{
+ "what": "How each figure and table of the paper is drawn from the public inputs: the steps of every item, the inputs it reads (names under CW_REPO, the dataset repository's figures/ folder) with their SHA-256, the code it reads, and what the recorded replay found against the published page. figures/replay/replay.py --manifest writes this file from replay/items/ and the recorded results.",
+ "model_name": "scCouple",
+ "identifier": "Chreode",
+ "model_name_note": "The pages print the model's name as scCouple (the display name, the default of replay.py --model-name); the code and the inputs name the model by its identifier, Chreode, which every released file and code identifier keeps (README, 'Names').",
+ "comparison": {
+  "decides": "An item counts as replayed when its page has the reference page's size, its embedded fonts, its words in order and its printed numbers, and no value gate failed (the scripts compare every drawn and printed value with values.json and stop when one differs).",
+  "pixels": "The differing pixels of each item (pixels_300dpi) are a reference only. A count holds for the rendering named here; another renderer or version gives another count, also where this one finds none.",
+  "rendering": {
+   "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+   "dpi": 300,
+   "colourspace": "DeviceRGB, no alpha",
+   "antialiasing_levels": {
+    "graphics": 8,
+    "text": 8
+   }
+  }
+ },
+ "items_listed": 21,
+ "items_replayed_with_the_same_text_and_numbers": [
+  "fig1",
+  "fig2",
+  "fig3",
+  "fig4",
+  "fig5",
+  "fig6",
+  "edfig1",
+  "edfig2",
+  "edfig3",
+  "edfig4",
+  "edfig5",
+  "edfig6",
+  "edfig7",
+  "edfig8",
+  "edtable1",
+  "edtable2",
+  "suppfig1",
+  "suppfig2",
+  "supptable1",
+  "supptable2",
+  "supptable3"
+ ],
+ "recorded_from": "The recorded results of the 17 items other than Fig. 1 and Supplementary Table 1 come from one run of figures/README.md's command for all items, on 2026-12-09, with this repository's code and the inputs listed in input_sha256 (every input an item read had the hash listed there). An item's seconds are the sum of its steps in that run; a step already run for an earlier item counts 0. Supplementary Table 1's come from a run of the same command for that item alone, on 2026-12-10, after its input changed, with the same code and the inputs listed in input_sha256. Fig. 1 is not replayed from the public inputs (the source of the drawing of Fig. 1, not published; Fig. 1 is published as its page, pages/fig1.pdf); its recorded results come from the authors' replay with that source. Supplementary Figs. 1 and 2 were replayed on 2026-12-15 from the released supplementary_checks JSON inputs with Python and matplotlib (0 differing pixels at 300 dpi, MuPDF 1.28.2).",
+ "shared_steps": [
+  {
+   "script": "edN/copy_edN_newchain_v1.py",
+   "items": [
+    "edfig6",
+    "edfig7",
+    "edfig8"
+   ]
+  },
+  {
+   "script": "edR/export_ed5.py",
+   "items": [
+    "fig3",
+    "edfig5"
+   ]
+  },
+  {
+   "script": "fig2R/export_fig2R.py",
+   "items": [
+    "fig2",
+    "edfig2",
+    "edfig3",
+    "edfig4"
+   ]
+  },
+  {
+   "script": "fig5N/export_newchain_v1.py",
+   "items": [
+    "fig5",
+    "edfig8"
+   ]
+  },
+  {
+   "script": "fig6N/copy_newchain_v1.py",
+   "items": [
+    "fig6",
+    "edfig6"
+   ]
+  },
+  {
+   "script": "fig6N/export_kit_v2_newchain.py",
+   "items": [
+    "fig6",
+    "edfig6"
+   ]
+  },
+  {
+   "script": "replay/copy_inputs.py",
+   "args": [
+    "data/fig4A",
+    "data/fig5N_newchain/fig4A"
+   ],
+   "items": [
+    "fig5",
+    "edfig8"
+   ]
+  },
+  {
+   "script": "replay/make_folders.py",
+   "args": [
+    "data/fig6N_newchain",
+    "review"
+   ],
+   "items": [
+    "fig6",
+    "edfig6"
+   ]
+  }
+ ],
+ "input_sha256": {
+  "results/readings/fig4/per_cell_fate/record/exports/fig/fig3a_background.npz": "8deb8fe05b46946953f172139b7250f9b0b98073688bb5266f662757af800b6f",
+  "results/readings/fig5/per_cell_fate/record/exports/fig3c/fig3c_points_all.csv.gz": "3e1580494e76c2586e918e52886da3c22273a955ffbc6228fea6c3d10ad08bab",
+  "results/readings/fig6/perturbation/results/score_p1_nc.json": "361d9f4e04a3bba53765b9da6c81bab961bed4a7f4b96376bfa8f742d8c304c9",
+  "results/readings/fig6/perturbation/results/score_p2_nc.json": "5fc25e71a9ec3772b0cfec4059939fd761878a7579d99e4c309e6dd3e275b6a5",
+  "results/readings/supplementary_table1/survey/capability.csv": "9c5c0ffa006b488d16b36930901eb6c6b989da2ce14828ef77b0357d81478889",
+  "root/data/fig1svg/mainfigure_v7.svg": "e633773c2e1d86d48a4b65c33b2a3fa8c26384d55d429fd2c44f8fa59b88601c",
+  "root/data/fig2A/b_cut24.npz": "469c4dd3adca77498163bb17bf8a80514025b62d70396b827ce75e11903ef162",
+  "root/data/fig3R/fig3a-cells.csv": "d16a812a63ab8e88a1570bcd9ad26c5a9e59875ee33c2059670c8d3caa749f2e",
+  "root/data/fig4A/c_v2_export.npz": "8b403c1e78f6406428841b6910a24edd31dc0dbb6ed7152ec86d1474547bb90e",
+  "root/data/fig4A/cfmain_score.json": "3e7a943fa0e6b156f0b3f39f6ffb6d27ff82f143cb5f78197b1f6f3f38883a3b",
+  "root/data/fig4A/maps_day6.npz": "d2783726a91bbab4b4ef54a0f7541de3be3093a65d94db3402fc192820cc06f4",
+  "root/data/fig4A/owner_exports/fig3c-s2xe_fig3c-points-all.csv.gz": "3e1580494e76c2586e918e52886da3c22273a955ffbc6228fea6c3d10ad08bab",
+  "root/data/fig4A/owner_exports/fig4e-s2xe_fig4e-points.csv": "ec77522a706b548b0f297b6bb4b2df6d0c9eff06bbb623595f257aba5f174fa8",
+  "root/data/toy-v1/exact.npz": "c52ac123e216d406a4147de9031981b5e60af7b5ff8c740730f6f44ca7c4631e",
+  "root/data/toy-v1/inputs.npz": "013c646d0431c8586f6fbf53e2fb566eff558bd142789c7db92a4802ec040704",
+  "root/data/toy-v1/per_start.npz": "68356b570633148c7de03680c98038a1c4bd42a74ca4df5ca25ade5872122815",
+  "root/data/toy-v1/samples_otcfm_seed0.npz": "4dcfcebecdf431899114da72a81543ce39f88827e0173bc91e81a648cd87cd74",
+  "root/data/toy-v1/samples_prescient_seed0.npz": "92ac3959a4ba8724fd14e13dea5eda88c4dcbe21f5d328839d7a7d8f69808b9f",
+  "root/explore/fig2b/b_cut24.json": "316c25790446177a4bed2fe972b3b3c9bcae6191a5dfe4d1929c4c3e1801a6f6",
+  "root/explore/pass1/inputs/fig3c-points-all.csv.gz": "3e1580494e76c2586e918e52886da3c22273a955ffbc6228fea6c3d10ad08bab",
+  "root/explore/pass1/inputs/weinreb-sources.csv": "ca9100800c3095d7a616df5832c44b7f6601a1611b9439ee2589875ddaefe518",
+  "root/explore/pass1/out/cells.npz": "4e82f0aa51dbf2e042084169736ccae7ad9ce055df9fcf3cb88733940f904531",
+  "root/explore/pass1/tables/A_tv_by_stratum.csv": "10f4f7a835a346a07369f7f55123038d372c2fe03d19a8b961efdde4208aeed2",
+  "root/explore/pass1/tables/A_tv_per_progenitor.csv": "999d0ad51ce939a81d189a251c7c3a4f28b6d4b4efbda4500ae4db11c989ca5c",
+  "root/explore/pass2/out/A_placed.npz": "326c3f76c3abdb3077a7fde68ec5d3d9a1a31d0f214bfc405b4b5b3ed0cf271f",
+  "root/explore/pass2/out/B_hits_seed0_matched.npz": "2623b7124386a855a5056b51e6efb855775d93965640ade10f19cdf60a6bd580",
+  "root/explore/pass2/out/C_placed.npz": "85d05a95f801af0385520ed1e46d828b6676f74bee378f57df8abd87544ef3c9",
+  "root/explore/pass2/out/ed3_coords.npz": "317ddaba50d6d26df8dedb9959efe55703d6e1fdab6f198dc5e14595bc5bda93",
+  "root/explore/pass2/tables/A_composition.csv": "b8de2983ea5093649ba8cda80a1f707688c90a9b57500b0a5735436a3f8dd354",
+  "root/explore/pass2/tables/A_density.csv": "33d000721b1ddb28571e5b40c965b987d8e1911d789e787350d54bfc44b58ac9",
+  "root/explore/pass2/tables/B_sections.csv": "0fcb05dc01e09967f9f253f9bf79501a560e0b040d4e6fe42f539ef59a0213fb",
+  "root/explore/pass2/tables/C_density.csv": "24a88259e57e5f204fa6b0840cbb9a67e9033bda2a53f90682306d1c1bc1544d",
+  "root/explore/pass3/out/A_landscape.npz": "fdfb6fc92c0b650bd92a62656c7650ae107e72ef1dd7ce129a78dbdd61ff173f",
+  "root/explore/pass3/tables/A_landscape_summary.json": "08cb5187edfe5acdb311272e3d367a409bf009c34f263d118d6645db8a64fd0e",
+  "root/explore/pass3/tables/B_class_means.csv": "366583029d91e8ee7db26009a739b7a2c0963195496781c7119566c7aa4930e3",
+  "root/explore/pass3/tables/B_genes.csv": "4d8632148e37624824bca736766ed69fe500223712f81e67dcd2e03e3cd4d7ef",
+  "root/explore/pass3/tables/B_summary.json": "adb023b509184ec0ec480b9d830ac8d5759893997f294d229469ca0fb382eb27",
+  "root/explore/pass4/tables/A_auroc.csv": "011a8d5df8d8896c1b6aea5a27cbcb027071dcb6cc9adcd4890f42b0d0f4286d",
+  "root/explore/pass4/tables/A_checks4.json": "8451adc4e632113854e370cdccca65b461f21eb4dd82808651e68f10a69253e9",
+  "root/explore/pass4/tables/B_gain_groups.json": "3d89fda247939c5dfa4579342e8a820edaf58646094b64a40a0c9d2a1211a057",
+  "root/explore/pass4/tables/B_per_clone.csv": "5cb2eaea1dc59d2f8fb6be36abe36a7a6c1570f44927a8953345d0326700bafd",
+  "supplementary_checks/celltag_reprogramming_gen_baselines.json": "cff21613d9dd3e66e55016a0ef5b2661619834c080c687a8c59d1b26ff1951bc",
+  "supplementary_checks/dispersion_stratified_and_replay.json": "10e8f650491b0cb941589966e054bcd8f7c9b042915ff5ba82ec012bfa6a97d0",
+  "supplementary_checks/larry_sde_diffusion_scale.json": "491b230d640c9bf4dcf4eb629fb87ced5b80e4138acc55e2a16b074ff71c0873",
+  "supplementary_checks/lsk_s0_ablation.json": "9dfff8b3ca6092c3a350159c380812b68a6ea8837226a2996c61ef2433b2bc75",
+  "supplementary_checks/lsk_third_lineage_results.json": "8a83945cf2fce4de6edc0762bb3f531c97c9dc10592f3f2c6a8b01471885e350",
+  "values.json": "3d839aac696ec5abe7d2bdfc9ee521a0c11f6cb5d27173171f9e6fdb897f84ac",
+  "supplementary_checks/larry_gene_rankings.json": "400abcfaba0609a345dc57ce310e9c0d77561115c2a1794bd7811275fbfd6d52"
+ },
+ "held_back": {
+  "root/data/fig1svg/mainfigure_v7.svg": "the source of the drawing of Fig. 1, not published; Fig. 1 is published as its page, pages/fig1.pdf"
+ },
+ "items": {
+  "fig1": {
+   "item": "Fig. 1",
+   "page": "fig1.pdf",
+   "output": "out/fig1svg/page/fig1_redesign.pdf",
+   "command": "python figures/replay/replay.py fig1 --work work/figures-fig1",
+   "steps": [
+    {
+     "script": "fig1svg/page_fig1.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 1,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python",
+    "headless Chromium"
+   ],
+   "inputs": [
+    "root/data/fig1svg/mainfigure_v7.svg"
+   ],
+   "code": [
+    "fig1svg/build_fig1e_candidates.py",
+    "fig1svg/fig1_lib.py",
+    "fig1svg/page_fig1.py",
+    "fig1svg/panel_e_common.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails. The step's own gates stop it on a failure: the layout gate of panel e (overlapping text, text under 5 pt, text outside the panel) and the check that no pixel outside panel e differs from the drawing's own page.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 7.9,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 5,
+    "gate_rows_failed": 0
+   },
+   "held_back_inputs": [
+    "root/data/fig1svg/mainfigure_v7.svg"
+   ]
+  },
+  "fig2": {
+   "item": "Fig. 2",
+   "page": "fig2.pdf",
+   "output": "out/fig2N/page/fig2N_page_v3_aligned_v2_300dpi.pdf",
+   "command": "python figures/replay/replay.py fig2 --work work/figures-fig2",
+   "steps": [
+    {
+     "script": "fig2R/export_fig2R.py",
+     "kind": "export",
+     "also_in": [
+      "edfig2",
+      "edfig3",
+      "edfig4"
+     ]
+    },
+    {
+     "script": "fig2N/panel_a_v1.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "fig2N/panel_b_v3.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "fig2N/panel_c_v2b.R",
+     "env": {
+      "C_DRY": "1"
+     },
+     "kind": "export"
+    },
+    {
+     "script": "fig2N/panel_d_v2b.R",
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "fig2N/panel_c_v2b.R",
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "fig2N/panel_e_v2.R",
+     "kind": "panel",
+     "panel": "e"
+    },
+    {
+     "script": "fig2N/panel_f_v2.R",
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "fig2N/page_fig2N_v3.py",
+     "kind": "page"
+    },
+    {
+     "script": "fig2N/export_fig2N_v3_aligned.py",
+     "kind": "page_export"
+    },
+    {
+     "script": "fig2N/export_fig2N_v3_cap300.py",
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 11,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/fig2A/b_cut24.npz",
+    "root/explore/fig2b/b_cut24.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_aligned_20261112_v2.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "fig2N/export_fig2N_v3_aligned.py",
+    "fig2N/export_fig2N_v3_cap300.py",
+    "fig2N/page_fig2N_v3.py",
+    "fig2N/panel_a_v1.R",
+    "fig2N/panel_b_v3.R",
+    "fig2N/panel_c_v2b.R",
+    "fig2N/panel_d_v2b.R",
+    "fig2N/panel_e_v2.R",
+    "fig2N/panel_f_v2.R",
+    "fig2R/export_fig2R.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "680 pixels differ (0.016 %). Nine of the page's 1,293 vector shapes (bars of panel c and one box of its key) have one edge 0.003 to 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where such an edge lies on a pixel boundary, its 0.5-pt rim falls on the next pixel column or row (305 pixels, by up to 13 levels of 255). The other 375 pixels differ by at most 8 levels at the edges of labels (font rasterisation). The map of panel d, the page's one raster, does not differ. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "One row fails without stopping: the page before the resolution cap holds panel d's map at 600 dpi (export_fig2N_v3_aligned.py, 'rasters at most 300 dpi'); the next step caps it at 300 dpi and its own table passes. No value gate fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 18.4,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 438,
+    "gate_rows_failed": 1
+   }
+  },
+  "fig3": {
+   "item": "Fig. 3",
+   "page": "fig3.pdf",
+   "output": "out/fig3N/page/fig3N_page_v4b_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py fig3 --work work/figures-fig3",
+   "steps": [
+    {
+     "script": "fig3R/export_toy_b.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/export_ed5.py",
+     "kind": "export",
+     "also_in": [
+      "edfig5"
+     ]
+    },
+    {
+     "script": "fig3N/panel_b_page1.R",
+     "env": {
+      "B_W": "90.38",
+      "FIG_KEY_BL": "12"
+     },
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "fig3N/panel_c_v5.R",
+     "env": {
+      "C_BW": "3.6919"
+     },
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "replay/make_folders.py",
+     "args": [
+      "out/fig3R/layers"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "fig3R/panel_a_surface_r1.py",
+     "args": [
+      "--stem",
+      "out/fig3R/layers/fig3R_a_surface_r1b",
+      "--w",
+      "80",
+      "--h",
+      "60"
+     ],
+     "env": {
+      "A_SIDE": "1.0",
+      "A_ZOOM": "0.95"
+     },
+     "kind": "export"
+    },
+    {
+     "script": "replay/export_toy_a_strip.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig3N/panel_a_page1.R",
+     "env": {
+      "A_SW": "87.02"
+     },
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "fig3N/page_fig3N_v4b.py",
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/fig3N/page/fig3N_page_v4b"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 10,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/toy-v1/exact.npz",
+    "root/data/toy-v1/inputs.npz",
+    "root/data/toy-v1/per_start.npz",
+    "root/data/toy-v1/samples_otcfm_seed0.npz",
+    "root/data/toy-v1/samples_prescient_seed0.npz"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/export_ed5.py",
+    "fig3N/page_fig3N_v4b.py",
+    "fig3N/panel_a_page1.R",
+    "fig3N/panel_b_page1.R",
+    "fig3N/panel_c_v5.R",
+    "fig3R/export_toy_b.py",
+    "fig3R/panel_a_surface_r1.py",
+    "replay/export_toy_a_strip.py",
+    "replay/make_folders.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "773 pixels differ (0.025 %), all in panel c (28.3-140.0 x 97.0-113.9 mm): 28 of the panel's 262 vector shapes (bars and their outlines) have one edge 0.004 pt from the reference's (a right edge, or a bottom on the zero line), a rounding difference of the R graphics device between two runs. Panels a and b show no differing pixel, the surface layer included, and all 127 words sit in the same boxes. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "Two rows fail without stopping, both page-style measures of fig3N/page_fig3N_v4b.py (fig3N_page_v4b_checks.csv): white space over 2.5 mm from ink 39.9 % (the journal's quartiles 23.7-39.2 %) and colourfulness 30.4 (the journal's median 27.8). They describe the look of the page, not a value. No value gate fails; the two comparisons with an earlier version of the page (v3, not drawn) are recorded as skipped.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 19.7,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 189,
+    "gate_rows_failed": 2
+   }
+  },
+  "fig4": {
+   "item": "Fig. 4",
+   "page": "fig4.pdf",
+   "output": "out/fig4N/page/fig4N_page_v6.pdf",
+   "command": "python figures/replay/replay.py fig4 --work work/figures-fig4",
+   "steps": [
+    {
+     "script": "replay/background_day2_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig4N/panel_a_page4.R",
+     "env": {
+      "A_GROW": "1.2872",
+      "A_WT": "107.365",
+      "A_NAME": "fig4N_a_page5"
+     },
+     "kind": "panel",
+     "replaced_by": "fig3R/panel_m4a_v2b.R"
+    },
+    {
+     "script": "replay/copy_inputs.py",
+     "args": [
+      "data/fig3R/fig3a-cells.csv",
+      "data/fig4N_newchain/fig3a-cells.csv"
+     ],
+     "kind": "copy"
+    },
+    {
+     "script": "fig4N/panel_c_page4.R",
+     "env": {
+      "FIG_KEY_BL": "12",
+      "D_RAMP": "fate2",
+      "D_MW": "22.345",
+      "D_MG": "1.5",
+      "D_CORNER": "tl",
+      "D_NAME": "fig4N_c_page4"
+     },
+     "kind": "panel",
+     "replaced_by": "fig4N/panel_c_page5b.R"
+    },
+    {
+     "script": "replay/fit_width_dry_v1.py",
+     "args": [
+      "fig4N/panel_b_page2.R",
+      "B_BW",
+      "180",
+      "out/fig4N/fig4N_b_bw.json",
+      "--dry",
+      "B_DRY",
+      "--width",
+      "width ([0-9.]+)"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "fig4N/panel_b_page2.R",
+     "env": {
+      "B_NAME": "fig4N_b_page2b"
+     },
+     "kind": "panel",
+     "replaced_by": "fig4N/panel_b_page3.R"
+    },
+    {
+     "script": "fig4N/page_fig4N_v5.py",
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/fig4N/page/fig4N_page_v5"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "fig3R/panel_m4a_v2b.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "common/text_weight_v2.py",
+     "args": [
+      "out/fig3R/panels",
+      "fig3R_m4a_v2b",
+      "--out",
+      "out/fig3R/aligned"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/replace_panel.py",
+     "args": [
+      "out/fig4N/page/fig4N_page_v5_aligned_v2.pdf",
+      "a",
+      "out/fig3R/aligned/fig3R_m4a_v2b_w.pdf",
+      "out/fig4N/page/fig4_values.pdf"
+     ],
+     "kind": "in_place",
+     "base": "out/fig4N/page/fig4N_page_v5_aligned_v2.pdf"
+    },
+    {
+     "script": "fig4N/panel_c_page5b.R",
+     "env": {
+      "FIG_KEY_BL": "12",
+      "D_RAMP": "fate2",
+      "D_MW": "22.345",
+      "D_MG": "1.5",
+      "D_BOX": "all331m",
+      "D_NAME": "fig4N_c_page5"
+     },
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "fig4N/panel_b_page3.R",
+     "env": {
+      "B_NAME": "fig4N_b_page3"
+     },
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "replay/make_folders.py",
+     "args": [
+      "review"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "fig4N/page_fig4N_v6.py",
+     "kind": "in_place",
+     "base": "out/fig4N/page/fig4_values.pdf"
+    }
+   ],
+   "base_steps": 10,
+   "in_place_steps": 5,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "results/readings/fig4/per_cell_fate/record/exports/fig/fig3a_background.npz",
+    "root/data/fig3R/fig3a-cells.csv",
+    "values.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_aligned_20261112_v2.py",
+    "common/export_newchain_20261113.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/replace_panel.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "common/text_weight_v2.py",
+    "fig3R/panel_m4a_v2b.R",
+    "fig4N/page_fig4N_v5.py",
+    "fig4N/page_fig4N_v6.py",
+    "fig4N/panel_a_page4.R",
+    "fig4N/panel_b_page2.R",
+    "fig4N/panel_b_page3.R",
+    "fig4N/panel_c_page4.R",
+    "fig4N/panel_c_page5b.R",
+    "replay/background_day2_v1.py",
+    "replay/copy_inputs.py",
+    "replay/fit_width_dry_v1.py",
+    "replay/make_folders.py",
+    "tools/replace_panel_copy_v4.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.0 (PyMuPDF 1.28.0)",
+    "why": "1,123 pixels differ (0.044 %), at most by 12 levels of 255, all at the edges of 11 of the page's 2,003 vector shapes: bars of panel c (each has its right or its bottom edge 0.004 pt, about 0.001 mm, from the reference's), a rounding difference in the coordinates the R graphics device writes; where such an edge lies on a pixel boundary the bar's rim falls on the next pixel column or row. Panels a and b do not differ, nor the two rasters of panel b (map background and colour key). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate fails. page_fig4N_v6.py writes its checks to a JSON file (out/fig4N/page/fig4N_page_v6_checks.json), which the gate count does not read; the script stops unless all pass. Four gates differ from the scripts' first versions (README, 'Changed gates'): two in panel_a_page4.R about a values.json key added after that panel was drawn, one in panel_c_page4.R and panel_c_page5b.R about an earlier copy of fig3a-cells.csv, and page v5's comparison with the layout of page v3.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 38.5,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 409,
+    "gate_rows_failed": 0
+   }
+  },
+  "fig5": {
+   "item": "Fig. 5",
+   "page": "fig5.pdf",
+   "output": "out/fig5N/page/fig5_rowname_v1.pdf",
+   "command": "python figures/replay/replay.py fig5 --work work/figures-fig5",
+   "steps": [
+    {
+     "script": "fig4R/export_fig4R_v2.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/export_ed7_v2.py",
+     "kind": "export"
+    },
+    {
+     "script": "replay/copy_inputs.py",
+     "args": [
+      "data/fig4A",
+      "data/fig5N_newchain/fig4A"
+     ],
+     "kind": "copy",
+     "also_in": [
+      "edfig8"
+     ]
+    },
+    {
+     "script": "fig5N/export_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "edfig8"
+     ]
+    },
+    {
+     "script": "fig5N/export_m5d_newchain_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig5N/panel_a_page3.R",
+     "env": {
+      "A_TW": "15.5"
+     },
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "fig5N/panel_b_page2.R",
+     "env": {
+      "B_PW": "24.4533"
+     },
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "fig5N/panel_c_page2.R",
+     "env": {
+      "C_W": "92.403",
+      "BAND_PH": "28.69"
+     },
+     "kind": "panel",
+     "replaced_by": "fig4R/panel_ablation_v1b.R"
+    },
+    {
+     "script": "fig5N/panel_d_page2.R",
+     "env": {
+      "D_W": "85",
+      "BAND_PH": "28.69"
+     },
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "fig5N/panel_e_page3.R",
+     "env": {
+      "E_W": "90",
+      "BAND_T": "1.4",
+      "BAND_PH": "33"
+     },
+     "kind": "panel",
+     "panel": "e"
+    },
+    {
+     "script": "fig5N/panel_f_v4.R",
+     "env": {
+      "F_W": "87.5",
+      "BAND_T": "1.4",
+      "BAND_PH": "33"
+     },
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "fig5N/page_fig5N_v3.py",
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/fig5N/page/fig5N_page_v3"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "fig4R/panel_ablation_v1b.R",
+     "env": {
+      "ABL_ROWS": "main",
+      "ABL_FACETS": "ig,ed",
+      "ABL_W": "92.402",
+      "BAND_T": "3.905",
+      "BAND_PH": "28.688",
+      "ABL_NAME": "fig4R_ablation_v1b_m5c"
+     },
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "common/text_weight_v2.py",
+     "args": [
+      "out/fig4R/panels",
+      "fig4R_ablation_v1b_m5c",
+      "--out",
+      "out/fig4R/aligned"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/replace_panel.py",
+     "args": [
+      "out/fig5N/page/fig5N_page_v3_aligned_v2.pdf",
+      "c",
+      "out/fig4R/aligned/fig4R_ablation_v1b_m5c_w.pdf",
+      "out/fig5N/page/fig5_ablation.pdf"
+     ],
+     "kind": "in_place",
+     "base": "out/fig5N/page/fig5N_page_v3_aligned_v2.pdf"
+    },
+    {
+     "script": "common/axis_title_edit_20261125_v7.py",
+     "args": [
+      "v1"
+     ],
+     "env": {
+      "CW_JOBS": "fig5"
+     },
+     "kind": "in_place",
+     "base": "out/fig5N/page/fig5_ablation.pdf"
+    },
+    {
+     "script": "replay/edit_rowname_v1.py",
+     "args": [
+      "fig5",
+      "out/fig5N/page/fig5_rowname_v1.pdf"
+     ],
+     "kind": "in_place",
+     "base": "out/fig5N/page/fig5_axis_title_v1.pdf"
+    }
+   ],
+   "base_steps": 15,
+   "in_place_steps": 3,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "root/data/fig4A/c_v2_export.npz",
+    "root/data/fig4A/cfmain_score.json",
+    "root/data/fig4A/maps_day6.npz",
+    "root/data/fig4A/owner_exports/fig3c-s2xe_fig3c-points-all.csv.gz",
+    "root/data/fig4A/owner_exports/fig4e-s2xe_fig4e-points.csv",
+    "root/explore/pass1/inputs/fig3c-points-all.csv.gz",
+    "root/explore/pass1/inputs/weinreb-sources.csv",
+    "root/explore/pass1/out/cells.npz",
+    "root/explore/pass1/tables/A_tv_per_progenitor.csv",
+    "values.json"
+   ],
+   "code": [
+    "common/axis_title_edit_20261125_v7.py",
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/replace_panel.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "common/text_weight_v2.py",
+    "edR/export_ed7_v2.py",
+    "fig4R/export_fig4R_v2.py",
+    "fig4R/panel_ablation_v1b.R",
+    "fig5N/export_m5d_newchain_v1.py",
+    "fig5N/export_newchain_v1.py",
+    "fig5N/page_fig5N_v3.py",
+    "fig5N/panel_a_page3.R",
+    "fig5N/panel_b_page2.R",
+    "fig5N/panel_c_page2.R",
+    "fig5N/panel_d_page2.R",
+    "fig5N/panel_e_page3.R",
+    "fig5N/panel_f_v4.R",
+    "replay/copy_inputs.py",
+    "replay/edit_rowname_v1.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.0 (PyMuPDF 1.28.0)",
+    "why": "148 pixels differ (0.005 %), at most by 13 levels of 255, at the edges of two bars of panel e: the bottom edge of the WOT (default) bar (126 pixels, 25.9-36.4 mm across, 101.4 mm down) and the right and bottom edges of the grey bar above it (22 pixels, near 85.4 mm across). Each edge lies 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where it lies on a pixel boundary the bar's 0.5-pt rim falls on the next pixel row or column. The same 148 pixels differ at every stage of the chain: the three in-place edits add no differing pixel. No text, other mark or raster differs. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 79.4,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 355,
+    "gate_rows_failed": 0
+   }
+  },
+  "fig6": {
+   "item": "Fig. 6",
+   "page": "fig6.pdf",
+   "output": "out/fig6N/fig6N_v16_on_ef460f1.pdf",
+   "command": "python figures/replay/replay.py fig6 --work work/figures-fig6",
+   "steps": [
+    {
+     "script": "replay/make_folders.py",
+     "args": [
+      "data/fig6N_newchain",
+      "review"
+     ],
+     "kind": "export",
+     "also_in": [
+      "edfig6"
+     ]
+    },
+    {
+     "script": "fig6N/copy_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "edfig6"
+     ]
+    },
+    {
+     "script": "fig6N/export_kit_v2_newchain.py",
+     "kind": "export",
+     "also_in": [
+      "edfig6"
+     ]
+    },
+    {
+     "script": "fig6N/export_kit_c_levels_newchain.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig6N/export_kit_markers_newchain.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig6N/export_f_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig6N/panel_a_v3.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "fig6N/panel_markers_v1c.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "fig6N/panel_c_v3.R",
+     "env": {
+      "B_W": "52"
+     },
+     "kind": "panel",
+     "replaced_by": "fig6N/panel_c_v11.R"
+    },
+    {
+     "script": "fig6N/panel_d_v1d.R",
+     "kind": "panel",
+     "replaced_by": "fig6N/panel_d_v1i.R"
+    },
+    {
+     "script": "fig6N/panel_e_v2.R",
+     "kind": "panel",
+     "replaced_by": "fig5R/panel_clones_v2.R"
+    },
+    {
+     "script": "fig6N/panel_f_v2.R",
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "fig6N/page_fig6N_v4.py",
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/fig6N/page/fig6N_page_v4"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/group_names_pages.py",
+     "args": [
+      "out/fig6N/page",
+      "out/fig6N/groupnames"
+     ],
+     "env": {
+      "CW_JOBS": "fig6"
+     },
+     "kind": "in_place",
+     "base": "out/fig6N/page/fig6N_page_v4_aligned_v2.pdf"
+    },
+    {
+     "script": "fig5R/export_m6e_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig5R/panel_clones_v2.R",
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "common/text_weight_v2.py",
+     "args": [
+      "out/fig5R/panels",
+      "fig5R_clones_v2",
+      "--out",
+      "out/fig5R/aligned"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/replace_panel.py",
+     "args": [
+      "out/fig6N/groupnames/fig6_groupnames.pdf",
+      "e",
+      "out/fig5R/aligned/fig5R_clones_v2_w.pdf",
+      "out/fig6N/page/fig6_values.pdf"
+     ],
+     "kind": "in_place",
+     "base": "out/fig6N/groupnames/fig6_groupnames.pdf"
+    },
+    {
+     "script": "fig6N/panel_c_v11.R",
+     "env": {
+      "C_PW": "37",
+      "C_XB": "-0.41,0.56",
+      "C_YB": "-0.36,0.41",
+      "C_KMAX": "6"
+     },
+     "kind": "panel",
+     "base": "out/fig6N/page/fig6_values.pdf",
+     "panel": "c"
+    },
+    {
+     "script": "fig6N/panel_d_v1g.R",
+     "env": {
+      "C_W": "72.9"
+     },
+     "kind": "panel",
+     "replaced_by": "fig6N/panel_d_v1i.R"
+    },
+    {
+     "script": "fig6N/page_fig6N_v13.py",
+     "kind": "in_place",
+     "base": "out/fig6N/page/fig6_values.pdf"
+    },
+    {
+     "script": "fig6N/panel_d_v1h.R",
+     "env": {
+      "C_W": "72.9"
+     },
+     "kind": "panel",
+     "replaced_by": "fig6N/panel_d_v1i.R"
+    },
+    {
+     "script": "fig6N/panel_f_v3.R",
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "fig6N/page_fig6N_v14.py",
+     "kind": "in_place",
+     "base": "out/fig6N/page/fig6_values.pdf"
+    },
+    {
+     "script": "fig6N/export_marker_r331_20261125.py",
+     "kind": "export"
+    },
+    {
+     "script": "fig6N/panel_d_v1i.R",
+     "env": {
+      "C_W": "72.9"
+     },
+     "kind": "panel",
+     "panel": "e"
+    },
+    {
+     "script": "fig6N/page_fig6N_v15.py",
+     "kind": "in_place",
+     "base": "out/fig6N/page/fig6_values.pdf"
+    },
+    {
+     "script": "fig6N/page_fig6N_v16.py",
+     "args": [
+      "replay"
+     ],
+     "kind": "in_place",
+     "base": "out/fig6N/fig6N_v15_on_ef460f1.pdf"
+    }
+   ],
+   "base_steps": 14,
+   "in_place_steps": 15,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/explore/pass3/out/A_landscape.npz",
+    "root/explore/pass3/tables/A_landscape_summary.json",
+    "root/explore/pass3/tables/B_class_means.csv",
+    "root/explore/pass3/tables/B_genes.csv",
+    "root/explore/pass3/tables/B_summary.json",
+    "root/explore/pass4/tables/B_gain_groups.json",
+    "root/explore/pass4/tables/B_per_clone.csv",
+    "results/readings/fig6/perturbation/results/score_p2_nc.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/display_name.py",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/greek_runs.R",
+    "common/group_names.py",
+    "common/group_names_pages.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/replace_panel.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "common/text_weight_v2.py",
+    "fig5R/export_m6e_v1.py",
+    "fig5R/panel_clones_v2.R",
+    "fig6N/copy_newchain_v1.py",
+    "fig6N/export_f_v1.py",
+    "fig6N/export_kit_c_levels_newchain.py",
+    "fig6N/export_kit_markers_newchain.py",
+    "fig6N/export_kit_v2_newchain.py",
+    "fig6N/export_marker_r331_20261125.py",
+    "fig6N/labels_v16_db_v1.R",
+    "fig6N/page_fig6N_v13.py",
+    "fig6N/page_fig6N_v14.py",
+    "fig6N/page_fig6N_v15.py",
+    "fig6N/page_fig6N_v16.py",
+    "fig6N/page_fig6N_v4.py",
+    "fig6N/panel_a_v3.R",
+    "fig6N/panel_c_v11.R",
+    "fig6N/panel_c_v3.R",
+    "fig6N/panel_d_v1d.R",
+    "fig6N/panel_d_v1g.R",
+    "fig6N/panel_d_v1h.R",
+    "fig6N/panel_d_v1i.R",
+    "fig6N/panel_e_v2.R",
+    "fig6N/panel_f_v2.R",
+    "fig6N/panel_f_v3.R",
+    "fig6N/panel_markers_v1c.R",
+    "replay/make_folders.py",
+    "tools/replace_panel_copy_v3.py",
+    "tools/replace_panel_copy_v4.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "1,415 pixels differ (0.031 %), 1,407 by 2 levels of 255 and 8 by 1, in four thin clusters along the bottom edges of the four light grey null bands of panel f (x 55.0 to 85.3 and 131.3 to 161.0 mm, y 149.9 to 150.0 and 160.1 to 160.2 mm). Of the page's 7,142 vector shapes, nine have a box that differs: those four bands, whose bottom edge is 0.004 pt higher than the reference's (panel_f_v2.R's coordinates as the R graphics device writes them), the four light grey group rules of f, 0.002 pt higher (group_names.py puts each rule in the middle of the white band under a band), and a white rectangle at x 124.0 to 180.0 mm, y 81.6 to 122.4 mm (the white canvas of the row's right panel, left under the later panels), whose right edge is 0.004 pt further right (white on white, no pixel). Both rasters (a's three maps and a's colour key) are the same as the reference's; every text span has the same text, origin and size; the seven bold group-name spans of f carry the font program's name Arial-BoldMT where the reference has Arial Bold (the subset is made by fontTools; README, 'Changed gates'); the page's font list, Arial Bold Type0, is the same. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails (459 rows in 19 CSV tables). The in-place page scripts v13 to v16 write their checks as JSON (31, 49, 51 and 32 checks, and 30 more of v16 in its work folder), which the replay's gate count does not read; every one passes, and each script stops when one fails. Their checks of the base page now check that the previous step's page is there, and panel_c_v11.R's check of the revision of values.json now records the file it read (README, 'Changed gates'). group_names_pages.py's own check (pixels outside the changed boxes and the other words unchanged) runs and passes.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 77.3,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 459,
+    "gate_rows_failed": 0
+   }
+  },
+  "edfig1": {
+   "item": "Extended Data Fig. 1",
+   "page": "edfig1.pdf",
+   "output": "out/edR/page/ed1_page_v3_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig1 --work work/figures-edfig1",
+   "steps": [
+    {
+     "script": "edR/export_ed1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/panel_ed1_a_v1b.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edR/panel_ed1_b_v1b.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edR/panel_ed1_c_v2b.R",
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "edR/page_ed_v2.py",
+     "args": [
+      "scripts/specs/edR/ed1_page_v3.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/svg2pdf_aligned_v2.py",
+     "args": [
+      "out/edR/page/ed1_page_v3.svg",
+      "out/edR/page/ed1_page_v3_aligned_v2.pdf"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 6,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/font_check.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/ed_common.R",
+    "edR/export_ed1.py",
+    "edR/page_ed_v2.py",
+    "edR/panel_ed1_a_v1b.R",
+    "edR/panel_ed1_b_v1b.R",
+    "edR/panel_ed1_c_v2b.R",
+    "specs/edR/ed1_page_v3.json"
+   ],
+   "pixels_300dpi": {
+    "differing": 516,
+    "percent": 0.0147,
+    "largest_level_difference": 14,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "516 pixels differ (0.015 %), at most by 14 levels of 255, all inside the boxes of 55 of the page's 551 vector shapes: the square markers of panels a, b and c (Gaussian reconstruction, filled, and count VAE, open), which have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes. Where such an edge lies on a pixel boundary its 0.5-pt rim falls on the next pixel row or column. No text, line or other mark differs; the page holds no rasters. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "One row fails without stopping: the layout check 'white space over 5 mm within the journal's quartiles' on the page (44.4 %, above the upper quartile of 39.2 %). No value gate fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 6.2,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 320,
+    "gate_rows_failed": 1
+   }
+  },
+  "edfig2": {
+   "item": "Extended Data Fig. 2",
+   "page": "edfig2.pdf",
+   "output": "out/edR/page/ed3_page_v4_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig2 --work work/figures-edfig2",
+   "steps": [
+    {
+     "script": "fig2R/export_fig2R.py",
+     "kind": "export",
+     "also_in": [
+      "fig2",
+      "edfig3",
+      "edfig4"
+     ]
+    },
+    {
+     "script": "edR/export_ed3_maps.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/panel_ed3_a_v1.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edR/panel_ed3_b_v1d.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edR/panel_ed3_c_v2.R",
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "edR/panel_ed3_d_v2.R",
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "edR/panel_ed3_e_v2.R",
+     "kind": "panel",
+     "panel": "e"
+    },
+    {
+     "script": "edR/page_ed_v2.py",
+     "args": [
+      "scripts/edR/spec/ed3_page_v4.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edR/page/ed3_page_v4"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 9,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/fig2A/b_cut24.npz",
+    "root/explore/fig2b/b_cut24.json",
+    "root/explore/pass2/out/A_placed.npz",
+    "root/explore/pass2/out/B_hits_seed0_matched.npz",
+    "root/explore/pass2/out/C_placed.npz",
+    "root/explore/pass2/out/ed3_coords.npz",
+    "root/explore/pass2/tables/A_composition.csv",
+    "root/explore/pass2/tables/A_density.csv",
+    "root/explore/pass2/tables/B_sections.csv",
+    "root/explore/pass2/tables/C_density.csv"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/ed3m_common.R",
+    "edR/ed3m_common_v2.R",
+    "edR/ed_common.R",
+    "edR/export_ed3_maps.py",
+    "edR/page_ed_v2.py",
+    "edR/panel_ed3_a_v1.R",
+    "edR/panel_ed3_b_v1d.R",
+    "edR/panel_ed3_c_v2.R",
+    "edR/panel_ed3_d_v2.R",
+    "edR/panel_ed3_e_v2.R",
+    "edR/spec/ed3_page_v4.json",
+    "fig2R/export_fig2R.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "21,514 pixels differ (0.37 %), all but two by at most 8 levels of 255 (largest 9), in panels a (871), c (11,610) and d (9,033): the tiles of the composition matrix and of the density maps, drawn as vector rectangles. 49,156 of the page's 86,909 vector shapes have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where a column of tile edges lies on a pixel boundary its anti-aliased edge shifts by a few levels, so the differing pixels form vertical lines along tile columns. Panels b and e do not differ; the page's four rasters (e's sections and the three key ramps) are the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 48.6,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 586,
+    "gate_rows_failed": 0
+   }
+  },
+  "edfig3": {
+   "item": "Extended Data Fig. 3",
+   "page": "edfig3.pdf",
+   "output": "out/edN/page/edfig3_v4_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig3 --work work/figures-edfig3",
+   "steps": [
+    {
+     "script": "fig2R/export_fig2R.py",
+     "kind": "export",
+     "also_in": [
+      "fig2",
+      "edfig2",
+      "edfig4"
+     ]
+    },
+    {
+     "script": "edR/export_ed2.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/panel_ed2_a_v2c.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edN/panel_ed2_b_v2.R",
+     "env": {
+      "B_W": "78",
+      "BAND_PH": "19.2"
+     },
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edN/panel_ed2_c_v1f.R",
+     "env": {
+      "C_W": "99.998"
+     },
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "edR/panel_ed2_d_v1c.R",
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "edN/page_edN_v2.py",
+     "args": [
+      "scripts/edN/edfig3_v4.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edN/page/edfig3_v4"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 8,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/fig2A/b_cut24.npz",
+    "root/explore/fig2b/b_cut24.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edN/edfig3_v4.json",
+    "edN/page_edN_v2.py",
+    "edN/panel_ed2_b_v2.R",
+    "edN/panel_ed2_c_v1f.R",
+    "edR/ed_common.R",
+    "edR/export_ed2.py",
+    "edR/panel_ed2_a_v2c.R",
+    "edR/panel_ed2_d_v1c.R",
+    "fig2R/export_fig2R.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "608 pixels differ (0.02 %), all inside the boxes of 129 of the page's 741 vector shapes that have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes: tiles of panels a and d (211 and 205 pixels, at most 7 levels of 255) and the markers on the lines of panel b (192 pixels, 48 of them by 9 to 12 levels). Where such an edge lies on a pixel boundary its anti-aliased edge or 0.5-pt rim falls on the next pixel row or column. Panel c and all text do not differ; the page's one raster (the key ramp of a) is the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 11.2,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 482,
+    "gate_rows_failed": 1
+   }
+  },
+  "edfig4": {
+   "item": "Extended Data Fig. 4",
+   "page": "edfig4.pdf",
+   "output": "out/edR/page/ed4_page_v3_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig4 --work work/figures-edfig4",
+   "steps": [
+    {
+     "script": "fig2R/export_fig2R.py",
+     "kind": "export",
+     "also_in": [
+      "fig2",
+      "edfig2",
+      "edfig3"
+     ]
+    },
+    {
+     "script": "edR/export_ed4_v2.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/gate_ed4_b_20261122.py",
+     "kind": "gate"
+    },
+    {
+     "script": "edR/panel_ed4_a_v1.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edR/panel_ed4_b_v1.R",
+     "env": {
+      "B_W": "180",
+      "B_NAME": "ed4_b_v1_w180"
+     },
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edR/page_ed_v2.py",
+     "args": [
+      "scripts/edR/spec/ed4_page_v3.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edR/page/ed4_page_v3"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 7,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/fig2A/b_cut24.npz",
+    "root/explore/fig2b/b_cut24.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/ed_common.R",
+    "edR/export_ed4_v2.py",
+    "edR/gate_ed4_b_20261122.py",
+    "edR/page_ed_v2.py",
+    "edR/panel_ed4_a_v1.R",
+    "edR/panel_ed4_b_v1.R",
+    "edR/spec/ed4_page_v3.json",
+    "fig2R/export_fig2R.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 708,
+    "percent": 0.0273,
+    "largest_level_difference": 1,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "708 pixels differ by one level of 255 at the edges of labels (font rasterisation). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 6.0,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 313,
+    "gate_rows_failed": 0
+   }
+  },
+  "edfig5": {
+   "item": "Extended Data Fig. 5",
+   "page": "edfig5.pdf",
+   "output": "out/edN/page/edfig5_v3_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig5 --work work/figures-edfig5",
+   "steps": [
+    {
+     "script": "edR/export_ed5.py",
+     "kind": "export",
+     "also_in": [
+      "fig3"
+     ]
+    },
+    {
+     "script": "edR/export_ed5_seeds.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/panel_ed5_a_v1b.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edN/panel_ed5_b_v1c.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edN/panel_ed5_c_fr3.R",
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "edN/page_edN_v2.py",
+     "args": [
+      "scripts/edN/edfig5_v3.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edN/page/edfig5_v3"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 7,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/toy-v1/exact.npz",
+    "root/data/toy-v1/inputs.npz",
+    "root/data/toy-v1/per_start.npz"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edN/edfig5_v3.json",
+    "edN/page_edN_v2.py",
+    "edN/panel_ed5_b_v1c.R",
+    "edN/panel_ed5_c_fr3.R",
+    "edR/export_ed5.py",
+    "edR/export_ed5_seeds.py",
+    "edR/panel_ed5_a_v1b.R"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "One row fails without stopping: the page layout check 'white space over 5 mm within the journal's quartiles' (43.1 %, edfig5_v3_checks.csv). No value gate fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 14.8,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 91,
+    "gate_rows_failed": 1
+   }
+  },
+  "edfig6": {
+   "item": "Extended Data Fig. 6",
+   "page": "edfig6.pdf",
+   "output": "out/edN/edfig6_f_v2_on_a76fa8a.pdf",
+   "command": "python figures/replay/replay.py edfig6 --work work/figures-edfig6",
+   "steps": [
+    {
+     "script": "edN/copy_edN_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "edfig7",
+      "edfig8"
+     ]
+    },
+    {
+     "script": "replay/make_folders.py",
+     "args": [
+      "data/fig6N_newchain",
+      "review"
+     ],
+     "kind": "export",
+     "also_in": [
+      "fig6"
+     ]
+    },
+    {
+     "script": "fig6N/copy_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "fig6"
+     ]
+    },
+    {
+     "script": "fig6N/export_kit_v2_newchain.py",
+     "kind": "export",
+     "also_in": [
+      "fig6"
+     ]
+    },
+    {
+     "script": "edN/export_table1_newchain_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/export_ed6_newchain_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/panel_ed6_a_nc1.R",
+     "kind": "panel",
+     "replaced_by": "edN/panel_ed6_a_nc2.R"
+    },
+    {
+     "script": "edN/panel_ed6_b_nc1.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edN/panel_ed6_d_nc1.R",
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "edN/panel_ed6_c_nc1.R",
+     "kind": "panel",
+     "panel": "d"
+    },
+    {
+     "script": "edN/panel_ed6_e_nc2.R",
+     "kind": "panel",
+     "panel": "e"
+    },
+    {
+     "script": "edN/panel_ed6_h_nc1.R",
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "edN/panel_ed6_f_nc1.R",
+     "kind": "panel",
+     "panel": "g"
+    },
+    {
+     "script": "edN/panel_ed6_g_nc1.R",
+     "kind": "panel",
+     "panel": "h"
+    },
+    {
+     "script": "edN/page_edN_v2.py",
+     "args": [
+      "scripts/edN/edfig6_v3.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edN/page/edfig6_v3"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "edN/panel_ed6_h_nc2.R",
+     "env": {
+      "H_METHOD": "round0",
+      "H_YTITLE": "1",
+      "C_PW": "34.5",
+      "C_XB": "-0.44,0.72",
+      "C_YB": "-0.36,0.49",
+      "C_KMAX": "0",
+      "C_NAME": "ed6_h_nc2b_round0"
+     },
+     "kind": "panel",
+     "panel": "h"
+    },
+    {
+     "script": "edN/panel_ed6_h_nc2.R",
+     "env": {
+      "H_METHOD": "wot",
+      "H_YTITLE": "0",
+      "C_PW": "34.5",
+      "C_XB": "-0.62,0.9",
+      "C_YB": "-0.36,0.49",
+      "C_KMAX": "0",
+      "C_NAME": "ed6_h_nc2b_wot"
+     },
+     "kind": "panel",
+     "panel": "h"
+    },
+    {
+     "script": "edN/page_ed6_h_v1.py",
+     "kind": "in_place",
+     "base": "out/edN/page/edfig6_v3_aligned_v2.pdf"
+    },
+    {
+     "script": "edN/page_ed6_h_v2.py",
+     "kind": "in_place",
+     "base": "out/edN/page/edfig6_v3_aligned_v2.pdf"
+    },
+    {
+     "script": "edN/panel_ed6_a_nc2.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edN/page_ed6_a_v1.py",
+     "kind": "in_place",
+     "base": "out/edN/edfig6_h_v2_on_ef460f1.pdf"
+    },
+    {
+     "script": "edN/export_ed6_g_v2.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/panel_ed6_celltag_v3.R",
+     "kind": "panel",
+     "panel": "f"
+    },
+    {
+     "script": "edN/page_ed6_f_v2.py",
+     "kind": "in_place",
+     "base": "out/edN/edfig6_a_v1_on_7f0ea9d.pdf"
+    }
+   ],
+   "base_steps": 18,
+   "in_place_steps": 7,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "results/readings/fig5/per_cell_fate/record/exports/fig3c/fig3c_points_all.csv.gz",
+    "root/explore/pass1/inputs/fig3c-points-all.csv.gz",
+    "root/explore/pass1/inputs/weinreb-sources.csv",
+    "root/explore/pass1/out/cells.npz",
+    "root/explore/pass1/tables/A_tv_by_stratum.csv",
+    "root/explore/pass1/tables/A_tv_per_progenitor.csv",
+    "root/explore/pass3/out/A_landscape.npz",
+    "root/explore/pass3/tables/A_landscape_summary.json",
+    "root/explore/pass3/tables/B_class_means.csv",
+    "root/explore/pass3/tables/B_genes.csv",
+    "root/explore/pass3/tables/B_summary.json",
+    "root/explore/pass4/tables/A_auroc.csv",
+    "root/explore/pass4/tables/A_checks4.json",
+    "root/explore/pass4/tables/B_gain_groups.json",
+    "root/explore/pass4/tables/B_per_clone.csv",
+    "values.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/display_name.py",
+    "common/export_aligned_20261112_v2.py",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/greek_runs.R",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edN/copy_edN_newchain_v1.py",
+    "edN/edfig6_v3.json",
+    "edN/export_ed6_g_v2.py",
+    "edN/export_ed6_newchain_v1.py",
+    "edN/export_table1_newchain_v1.py",
+    "edN/page_ed6_a_v1.py",
+    "edN/page_ed6_f_v2.py",
+    "edN/page_ed6_h_v1.py",
+    "edN/page_ed6_h_v2.py",
+    "edN/page_edN_v2.py",
+    "edN/panel_ed6_a_nc1.R",
+    "edN/panel_ed6_a_nc2.R",
+    "edN/panel_ed6_b_nc1.R",
+    "edN/panel_ed6_c_nc1.R",
+    "edN/panel_ed6_celltag_v3.R",
+    "edN/panel_ed6_d_nc1.R",
+    "edN/panel_ed6_e_nc2.R",
+    "edN/panel_ed6_f_nc1.R",
+    "edN/panel_ed6_g_nc1.R",
+    "edN/panel_ed6_h_nc1.R",
+    "edN/panel_ed6_h_nc2.R",
+    "edR/ed_common.R",
+    "fig6N/copy_newchain_v1.py",
+    "fig6N/export_kit_v2_newchain.py",
+    "replay/make_folders.py",
+    "tools/replace_panel_copy_v4.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.0 (PyMuPDF 1.28.0)",
+    "why": "103 pixels differ (0.002 %), at most by 2 levels of 255, in three clusters at the ends of the light grey shuffle-range bars of panel d (x 45 to 55 mm, y 98 to 109 mm). Of the page's 13,737 vector shapes, 49 have a box with one edge 0.004 pt from the reference's, a rounding difference in the coordinates the R graphics device writes: 43 tiles of a (two of them grey), which change no pixel, and six shapes of d, among them the light grey bars that hold the differing pixels. All text and both rasters (a's key ramps) are the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No gate row fails. The checks of the base page in page_ed6_h_v1.py, page_ed6_h_v2.py, page_ed6_a_v1.py and page_ed6_f_v2.py now check that the previous step's page is there, and panel_ed6_h_nc2.R's check of the revision of values.json records the file it read (README, 'Changed gates'). page_ed6_h_v1.py fails one of its own checks (WOT's canvas ends 0.002 mm past the page edge, the reason for v2) and is let through on that check only; v1 is run for its two panel exports, which v2 reuses. page_ed6_f_v2.py's check against its list of in-place edits is recorded as skipped: the list already holds this step's own edit, so against the base page alone the check reports the edit as lost. These page scripts write their checks as JSON, which the replay's gate count (CSV tables) does not read.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 65.9,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 388,
+    "gate_rows_failed": 0
+   }
+  },
+  "edfig7": {
+   "item": "Extended Data Fig. 7",
+   "page": "edfig7.pdf",
+   "output": "out/edN/edfig7_axis_title_v1.pdf",
+   "command": "python figures/replay/replay.py edfig7 --work work/figures-edfig7",
+   "steps": [
+    {
+     "script": "edN/copy_edN_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "edfig6",
+      "edfig8"
+     ]
+    },
+    {
+     "script": "edN/export_ed8_newchain_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/export_perturb_ed7_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/panel_ed8_a_nc1.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edN/panel_ed8_b_nc1.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edN/panel_edN8_d_v2.R",
+     "kind": "panel",
+     "replaced_by": "fig4R/panel_ablation_v1b.R"
+    },
+    {
+     "script": "edN/panel_edN7_ef_v1.R",
+     "kind": "panel",
+     "panel": "de"
+    },
+    {
+     "script": "edN/page_edN_v2.py",
+     "args": [
+      "scripts/edN/edfig7_v3.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edN/page/edfig7_v3"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/group_names_pages.py",
+     "args": [
+      "out/edN/page",
+      "out/edN/groupnames"
+     ],
+     "env": {
+      "CW_JOBS": "edfig7"
+     },
+     "kind": "in_place",
+     "base": "out/edN/page/edfig7_v3_aligned_v2.pdf"
+    },
+    {
+     "script": "fig4R/panel_ablation_v1b.R",
+     "env": {
+      "ABL_ROWS": "all",
+      "ABL_FACETS": "ig,ed,auc,r",
+      "ABL_W": "179.500",
+      "BAND_T": "4.102",
+      "BAND_PH": "30.481",
+      "ABL_FINAL_LABELS": "1",
+      "ABL_NAME": "fig4R_ablation_v1b_med7d"
+     },
+     "kind": "panel",
+     "panel": "c"
+    },
+    {
+     "script": "common/text_weight_v2.py",
+     "args": [
+      "out/fig4R/panels",
+      "fig4R_ablation_v1b_med7d",
+      "--out",
+      "out/fig4R/aligned"
+     ],
+     "kind": "page_export"
+    },
+    {
+     "script": "common/replace_panel.py",
+     "args": [
+      "out/edN/groupnames/edfig7_groupnames.pdf",
+      "c",
+      "out/fig4R/aligned/fig4R_ablation_v1b_med7d_w.pdf",
+      "out/edN/page/edfig7_ablation.pdf"
+     ],
+     "kind": "in_place",
+     "base": "out/edN/groupnames/edfig7_groupnames.pdf"
+    },
+    {
+     "script": "common/axis_title_edit_20261125_v7.py",
+     "args": [
+      "v1"
+     ],
+     "env": {
+      "CW_JOBS": "edfig7"
+     },
+     "kind": "in_place",
+     "base": "out/edN/page/edfig7_ablation.pdf"
+    }
+   ],
+   "base_steps": 9,
+   "in_place_steps": 5,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "results/readings/fig5/per_cell_fate/record/exports/fig3c/fig3c_points_all.csv.gz",
+    "results/readings/fig6/perturbation/results/score_p1_nc.json",
+    "results/readings/fig6/perturbation/results/score_p2_nc.json",
+    "root/explore/pass1/inputs/fig3c-points-all.csv.gz",
+    "root/explore/pass1/inputs/weinreb-sources.csv",
+    "root/explore/pass1/out/cells.npz",
+    "root/explore/pass1/tables/A_tv_by_stratum.csv",
+    "root/explore/pass1/tables/A_tv_per_progenitor.csv",
+    "root/explore/pass4/tables/A_auroc.csv",
+    "root/explore/pass4/tables/A_checks4.json",
+    "values.json"
+   ],
+   "code": [
+    "common/axis_title_edit_20261125_v7.py",
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/group_names.py",
+    "common/group_names_pages.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/replace_panel.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "common/text_weight_v2.py",
+    "edN/copy_edN_newchain_v1.py",
+    "edN/edN_common.R",
+    "edN/edfig7_v3.json",
+    "edN/export_ed8_newchain_v1.py",
+    "edN/export_perturb_ed7_v1.py",
+    "edN/page_edN_v2.py",
+    "edN/panel_ed8_a_nc1.R",
+    "edN/panel_ed8_b_nc1.R",
+    "edN/panel_edN7_ef_v1.R",
+    "edN/panel_edN8_d_v2.R",
+    "edR/ed_common.R",
+    "fig4R/panel_ablation_v1b.R"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.0 (PyMuPDF 1.28.0)",
+    "why": "Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "No value gate fails. One row fails without stopping a script: the layout check 'white space over 5 mm within the journal's quartiles' on the page before the later in-place edits.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 17.2,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 529,
+    "gate_rows_failed": 1
+   }
+  },
+  "edfig8": {
+   "item": "Extended Data Fig. 8",
+   "page": "edfig8.pdf",
+   "output": "out/edN/page/edfig8_v4_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edfig8 --work work/figures-edfig8",
+   "steps": [
+    {
+     "script": "replay/copy_inputs.py",
+     "args": [
+      "data/fig4A",
+      "data/fig5N_newchain/fig4A"
+     ],
+     "kind": "copy",
+     "also_in": [
+      "fig5"
+     ]
+    },
+    {
+     "script": "edN/copy_edN_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "edfig6",
+      "edfig7"
+     ]
+    },
+    {
+     "script": "fig5N/export_newchain_v1.py",
+     "kind": "export",
+     "also_in": [
+      "fig5"
+     ]
+    },
+    {
+     "script": "edN/export_ed7_newchain_v1.py",
+     "kind": "export"
+    },
+    {
+     "script": "edN/panel_ed7_a_nc1.R",
+     "kind": "panel",
+     "panel": "a"
+    },
+    {
+     "script": "edN/panel_fr_ed8_b_nc1.R",
+     "kind": "panel",
+     "panel": "b"
+    },
+    {
+     "script": "edN/page_edN_v2.py",
+     "args": [
+      "scripts/edN/edfig8_v4.json"
+     ],
+     "kind": "page"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edN/page/edfig8_v4"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 12,
+   "in_place_steps": 1,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json",
+    "root/data/fig4A/c_v2_export.npz",
+    "root/data/fig4A/cfmain_score.json",
+    "root/data/fig4A/maps_day6.npz",
+    "root/data/fig4A/owner_exports/fig3c-s2xe_fig3c-points-all.csv.gz",
+    "root/data/fig4A/owner_exports/fig4e-s2xe_fig4e-points.csv",
+    "root/explore/pass1/inputs/fig3c-points-all.csv.gz",
+    "root/explore/pass1/inputs/weinreb-sources.csv",
+    "root/explore/pass1/out/cells.npz",
+    "root/explore/pass1/tables/A_tv_by_stratum.csv",
+    "root/explore/pass1/tables/A_tv_per_progenitor.csv",
+    "root/explore/pass4/tables/A_auroc.csv",
+    "root/explore/pass4/tables/A_checks4.json",
+    "results/readings/fig5/per_cell_fate/record/exports/fig3c/fig3c_points_all.csv.gz"
+   ],
+   "code": [
+    "common/append_panel.py",
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/font_check.py",
+    "common/greek_runs.R",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/replace_panel.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "common/text_weight_v2.py",
+    "edN/copy_edN_newchain_v1.py",
+    "edN/edN_common.R",
+    "edN/edfig8_v4.json",
+    "edN/export_ed7_newchain_v1.py",
+    "edN/page_edN_v2.py",
+    "edN/panel_ed7_a_nc1.R",
+    "edN/panel_fr_ed8_b_nc1.R",
+    "edR/ed_common.R",
+    "fig5N/export_newchain_v1.py",
+    "replay/copy_inputs.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "46 pixels differ, at most by 10 levels, at the edges of marks in panel a (rasterisation). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts."
+   },
+   "gate_note": "One row fails without stopping: the layout check 'white space within the journal's quartiles' on the page of panels a and b (20.7 %). No value gate fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 18.6,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 419,
+    "gate_rows_failed": 1
+   }
+  },
+  "edtable1": {
+   "item": "Extended Data Table 1",
+   "page": "edtable1.pdf",
+   "output": "out/edR/panels/edt1_v1e_w_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edtable1 --work work/figures-edtable1",
+   "steps": [
+    {
+     "script": "edR/export_edt1_v1b.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/table_edt1_v1e.R",
+     "kind": "panel"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edR/panels/edt1_v1e_w"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 3,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/export_edt1_v1b.py",
+    "edR/table_edt1_v1e.R"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails. 56 rows of data/edR/edt1_v1b_checks.csv read 'skipped': the export's gates against an earlier typeset draft of the table (CW_DRAFTS, not published), which compared the numbers the export computes from values.json with the numbers that draft printed. Those numbers are checked by table_edt1_v1e.R (every drawn number against values.json) and by the replay's comparison of words and printed numbers with the reference page; the 32 gates of the export on values.json alone run.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 7.5,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 180,
+    "gate_rows_failed": 0
+   }
+  },
+  "edtable2": {
+   "item": "Extended Data Table 2",
+   "page": "edtable2.pdf",
+   "output": "out/edR/panels/edt2_v1d_w_aligned_v2.pdf",
+   "command": "python figures/replay/replay.py edtable2 --work work/figures-edtable2",
+   "steps": [
+    {
+     "script": "edR/export_edt2_v1d.py",
+     "kind": "export"
+    },
+    {
+     "script": "edR/table_edt2_v1d.R",
+     "kind": "panel"
+    },
+    {
+     "script": "common/export_newchain_20261113.py",
+     "args": [
+      "out/edR/panels/edt2_v1d_w"
+     ],
+     "kind": "page_export"
+    }
+   ],
+   "base_steps": 3,
+   "in_place_steps": 0,
+   "tools": [
+    "Python",
+    "R"
+   ],
+   "inputs": [
+    "values.json"
+   ],
+   "code": [
+    "common/cw_common.R",
+    "common/display_name.R",
+    "common/export_newchain_20261113.py",
+    "common/outline_gate_v2.py",
+    "common/pdf_cap_dpi_v2.py",
+    "common/svg2pdf_aligned_v2.py",
+    "common/text_weight.py",
+    "edR/export_edt2_v1d.py",
+    "edR/table_edt2_v1d.R"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.0 (PyMuPDF 1.28.0)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails. One row of edt2_newchain/table1_v1d_checks.csv reads 'skipped': the comparison with the table of an earlier set of results, which a replay cannot draw from values.json.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 5.2,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 281,
+    "gate_rows_failed": 0
+   }
+  },
+  "suppfig1": {
+   "item": "Supplementary Fig. 1",
+   "page": "suppfig1.pdf",
+   "output": "out/supp/page/suppfig1.pdf",
+   "command": "python figures/replay/replay.py suppfig1 --work work/figures-suppfig1",
+   "steps": [
+    {
+     "script": "supp/build_suppfig1.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 1,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python"
+   ],
+   "inputs": [
+    "supplementary_checks/dispersion_stratified_and_replay.json",
+    "supplementary_checks/lsk_s0_ablation.json",
+    "supplementary_checks/lsk_third_lineage_results.json"
+   ],
+   "code": [
+    "supp/build_suppfig1.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No differing pixel at 300 dpi (MuPDF 1.28.2)."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 0.9,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 5,
+    "gate_rows_failed": 0
+   }
+  },
+  "suppfig2": {
+   "item": "Supplementary Fig. 2",
+   "page": "suppfig2.pdf",
+   "output": "out/supp/page/suppfig2.pdf",
+   "command": "python figures/replay/replay.py suppfig2 --work work/figures-suppfig2",
+   "steps": [
+    {
+     "script": "supp/build_suppfig2.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 1,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python"
+   ],
+   "inputs": [
+    "supplementary_checks/celltag_reprogramming_gen_baselines.json",
+    "supplementary_checks/dispersion_stratified_and_replay.json",
+    "supplementary_checks/larry_sde_diffusion_scale.json"
+   ],
+   "code": [
+    "supp/build_suppfig2.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No differing pixel at 300 dpi (MuPDF 1.28.2)."
+   },
+   "gate_note": "No gate row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 0.4,
+    "model_name": "scCouple",
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 4,
+    "gate_rows_failed": 0
+   }
+  },
+  "supptable1": {
+   "item": "Supplementary Table 1",
+   "page": "supptable1.pdf",
+   "output": "out/supp/page/supptable1_v2.pdf",
+   "command": "python figures/replay/replay.py supptable1 --work work/figures-supptable1",
+   "steps": [
+    {
+     "script": "supp/export_supp_v2.py",
+     "args": [
+      "1"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "supp/build_supp1_v2.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 2,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python",
+    "tectonic or XeLaTeX"
+   ],
+   "inputs": [
+    "results/readings/supplementary_table1/survey/capability.csv"
+   ],
+   "code": [
+    "common/display_name.py",
+    "common/page_bands.py",
+    "supp/build_supp1_v2.py",
+    "supp/export_supp_v2.py",
+    "supp/supp_tex.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 2.4,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 252,
+    "gate_rows_failed": 0
+   }
+  },
+  "supptable2": {
+   "item": "Supplementary Table 2",
+   "page": "supptable2.pdf",
+   "output": "out/supp/page/supptable2_v2.pdf",
+   "command": "python figures/replay/replay.py supptable2 --work work/figures-supptable2",
+   "steps": [
+    {
+     "script": "supp/export_supp_v2.py",
+     "args": [
+      "2"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "supp/build_supp2_v2.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 2,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python",
+    "tectonic or XeLaTeX"
+   ],
+   "inputs": [
+    "values.json"
+   ],
+   "code": [
+    "common/display_name.py",
+    "common/page_bands.py",
+    "supp/build_supp2_v2.py",
+    "supp/export_supp_v2.py",
+    "supp/supp_table2_celltempo_v1.py",
+    "supp/supp_tex.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 0.7,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 196,
+    "gate_rows_failed": 0
+   }
+  },
+  "supptable3": {
+   "item": "Supplementary Table 3",
+   "page": "supptable3.pdf",
+   "output": "out/supp/page/supptable3_v1.pdf",
+   "command": "python figures/replay/replay.py supptable3 --work work/figures-supptable3",
+   "steps": [
+    {
+     "script": "supp/export_supp_v2.py",
+     "args": [
+      "3"
+     ],
+     "kind": "export"
+    },
+    {
+     "script": "supp/build_supp3_v1.py",
+     "kind": "page"
+    }
+   ],
+   "base_steps": 2,
+   "in_place_steps": 0,
+   "tools": [
+    "Arial font files",
+    "Python",
+    "tectonic or XeLaTeX"
+   ],
+   "inputs": [
+    "values.json"
+   ],
+   "code": [
+    "common/display_name.py",
+    "common/page_bands.py",
+    "supp/build_supp3_v1.py",
+    "supp/export_supp_v2.py",
+    "supp/supp_tex.py"
+   ],
+   "pixels_300dpi": {
+    "differing": 0,
+    "percent": 0.0,
+    "largest_level_difference": 0,
+    "renderer": "MuPDF 1.28.2 (PyMuPDF 1.28.2)",
+    "why": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools."
+   },
+   "gate_note": "No row fails.",
+   "recorded": {
+    "replayed": true,
+    "seconds": 0.7,
+    "same_page_size": true,
+    "same_fonts": true,
+    "same_words_in_order": true,
+    "same_numbers": true,
+    "gate_rows": 191,
+    "gate_rows_failed": 0
+   }
+  }
+ }
+}

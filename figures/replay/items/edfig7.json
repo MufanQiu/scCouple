@@ -1,0 +1,114 @@
+{
+ "item": "Extended Data Fig. 7",
+ "page": "edfig7.pdf",
+ "output": "out/edN/edfig7_axis_title_v1.pdf",
+ "steps": [
+  {
+   "script": "edN/copy_edN_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/export_ed8_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/export_perturb_ed7_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/panel_ed8_a_nc1.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edN/panel_ed8_b_nc1.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edN/panel_edN8_d_v2.R",
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig4R/panel_ablation_v1b.R"
+  },
+  {
+   "script": "edN/panel_edN7_ef_v1.R",
+   "kind": "panel",
+   "panel": "de"
+  },
+  {
+   "script": "edN/page_edN_v2.py",
+   "args": [
+    "scripts/edN/edfig7_v3.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edN/page/edfig7_v3"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/group_names_pages.py",
+   "args": [
+    "out/edN/page",
+    "out/edN/groupnames"
+   ],
+   "env": {
+    "CW_JOBS": "edfig7"
+   },
+   "kind": "in_place",
+   "base": "out/edN/page/edfig7_v3_aligned_v2.pdf"
+  },
+  {
+   "script": "fig4R/panel_ablation_v1b.R",
+   "env": {
+    "ABL_ROWS": "all",
+    "ABL_FACETS": "ig,ed,auc,r",
+    "ABL_W": "179.500",
+    "BAND_T": "4.102",
+    "BAND_PH": "30.481",
+    "ABL_FINAL_LABELS": "1",
+    "ABL_NAME": "fig4R_ablation_v1b_med7d"
+   },
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "common/text_weight_v2.py",
+   "args": [
+    "out/fig4R/panels",
+    "fig4R_ablation_v1b_med7d",
+    "--out",
+    "out/fig4R/aligned"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/replace_panel.py",
+   "args": [
+    "out/edN/groupnames/edfig7_groupnames.pdf",
+    "c",
+    "out/fig4R/aligned/fig4R_ablation_v1b_med7d_w.pdf",
+    "out/edN/page/edfig7_ablation.pdf"
+   ],
+   "kind": "in_place",
+   "base": "out/edN/groupnames/edfig7_groupnames.pdf"
+  },
+  {
+   "script": "common/axis_title_edit_20261125_v7.py",
+   "args": [
+    "v1"
+   ],
+   "env": {
+    "CW_JOBS": "edfig7"
+   },
+   "kind": "in_place",
+   "base": "out/edN/page/edfig7_ablation.pdf"
+  }
+ ],
+ "pixel_note": "Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No value gate fails. One row fails without stopping a script: the layout check 'white space over 5 mm within the journal's quartiles' on the page before the later in-place edits."
+}

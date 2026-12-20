@@ -1,0 +1,56 @@
+{
+ "item": "Extended Data Fig. 2",
+ "page": "edfig2.pdf",
+ "output": "out/edR/page/ed3_page_v4_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "fig2R/export_fig2R.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed3_maps.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/panel_ed3_a_v1.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edR/panel_ed3_b_v1d.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edR/panel_ed3_c_v2.R",
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "edR/panel_ed3_d_v2.R",
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "edR/panel_ed3_e_v2.R",
+   "kind": "panel",
+   "panel": "e"
+  },
+  {
+   "script": "edR/page_ed_v2.py",
+   "args": [
+    "scripts/edR/spec/ed3_page_v4.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edR/page/ed3_page_v4"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "21,514 pixels differ (0.37 %), all but two by at most 8 levels of 255 (largest 9), in panels a (871), c (11,610) and d (9,033): the tiles of the composition matrix and of the density maps, drawn as vector rectangles. 49,156 of the page's 86,909 vector shapes have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where a column of tile edges lies on a pixel boundary its anti-aliased edge shifts by a few levels, so the differing pixels form vertical lines along tile columns. Panels b and e do not differ; the page's four rasters (e's sections and the three key ramps) are the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails."
+}

@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+message: "If you use this software, please cite the paper below."
+type: software
+authors:
+  - given-names: Mufan
+    family-names: Qiu
+    affiliation: "University of North Carolina at Chapel Hill"
+  - given-names: Ruichen
+    family-names: Zhang
+    affiliation: "University of North Carolina at Chapel Hill"
+  - given-names: Yinuo
+    family-names: Xu
+    affiliation: "University of Pennsylvania"
+  - given-names: Konstantinos
+    family-names: Tsingas
+    affiliation: "University of Pennsylvania"
+  - given-names: Genhui
+    family-names: Zheng
+    affiliation: "The University of Texas at Austin"
+  - given-names: Yuhang
+    family-names: Chen
+    affiliation: "University of North Carolina at Chapel Hill"
+  - given-names: Ying
+    family-names: Ding
+    affiliation: "The University of Texas at Austin"
+  - given-names: Qi
+    family-names: Long
+    affiliation: "University of Pennsylvania"
+  - given-names: Tianlong
+    family-names: Chen
+    affiliation: "University of North Carolina at Chapel Hill"
+repository-code: "https://github.com/MufanQiu/scCouple"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+  year: 2026
+  authors:
+    - given-names: Mufan
+      family-names: Qiu
+    - given-names: Ruichen
+      family-names: Zhang
+    - given-names: Yinuo
+      family-names: Xu
+    - given-names: Konstantinos
+      family-names: Tsingas
+    - given-names: Genhui
+      family-names: Zheng
+    - given-names: Yuhang
+      family-names: Chen
+    - given-names: Ying
+      family-names: Ding
+    - given-names: Qi
+      family-names: Long
+    - given-names: Tianlong
+      family-names: Chen

@@ -1,0 +1,25 @@
+{
+ "what": "the small parameter-matched model of Extended Data Fig. 3c: its parameter count and the readings that compare it with the other arms (three seeds paired by seed number, t 95 % interval with df 2, one-sided p in the stated direction, two-sided p listed)",
+ "n_params": 575428,
+ "readings": {
+  "C1": {
+   "what": "the small model minus the best snapshot baseline (lowest three-seed mean among OT-CFM, OT-MFM, PI-SDE, PRESCIENT and WFR-MFM in the joint table, chosen per metric)",
+   "other": "best",
+   "metrics": [
+    "energy",
+    "mmd"
+   ],
+   "direction": "lower"
+  },
+  "C3": {
+   "what": "the small model minus the model trained from scratch (41.3M parameters)",
+   "other": "es",
+   "metrics": [
+    "energy",
+    "mmd"
+   ],
+   "direction": "higher"
+  }
+ },
+ "read_by": "experiments.forecasting.small_model_control (readings: readings.<name>.other, .metrics, .direction; the sha256 of this file is recorded as settings_sha256) and experiments.analyses.checks.small_model_control_check (n_params, which every selection run must have written)"
+}

@@ -1,0 +1,13 @@
+{
+ "item": "Fig. 1",
+ "page": "fig1.pdf",
+ "output": "out/fig1svg/page/fig1_redesign.pdf",
+ "steps": [
+  {
+   "script": "fig1svg/page_fig1.py",
+   "kind": "page"
+  }
+ ],
+ "pixel_note": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools.",
+ "gate_note": "No row fails. The step's own gates stop it on a failure: the layout gate of panel e (overlapping text, text under 5 pt, text outside the panel) and the check that no pixel outside panel e differs from the drawing's own page."
+}

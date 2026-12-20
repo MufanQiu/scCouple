@@ -1,0 +1,1628 @@
+{
+ "source": "scLTdb, Zenodo record 12176634: h5ad files and zip archives of h5ad files",
+ "note": "One row per scLTdb h5ad file, in the order the expanded-corpus plan reads them. path is relative to the local scLTdb copy (paths.data(\"external/scltdb\")): files inside a zip archive (label <archive>.zip::<file>) are expected under unzipped/<archive name without .zip>/, the other files at the top level. species, n_cells, time_points and linear_expression.chosen were read from the files; file_sha256 is the sha256 of the file, recorded by expanded_corpus pack-file next to the sha256 it computes.",
+ "rows": [
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R1_head.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R1_head.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1623,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R1_wkm.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R1_wkm.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1397,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R2_wkm.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R2_wkm.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1784,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R3_head.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R3_head.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1054,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R4_fin.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R4_fin.h5ad",
+   "species": "zebrafish",
+   "n_cells": 3345,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R4_wkm.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R4_wkm.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1250,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Alemany_2018_Nature.zip::Alemany_2018_Nature_R5_fin.h5ad",
+   "path": "unzipped/Alemany_2018_Nature/Alemany_2018_Nature_R5_fin.h5ad",
+   "species": "zebrafish",
+   "n_cells": 1779,
+   "file_sha256": "c2785453b6c3063131c59d570695434729e4cfd5797acaf67456d17e617695be",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Bandler_2022_Nature.zip::Bandler_2022_Nature_OB.h5ad",
+   "path": "unzipped/Bandler_2022_Nature/Bandler_2022_Nature_OB.h5ad",
+   "species": "mouse",
+   "n_cells": 7590,
+   "file_sha256": "5248d0f57ef8096aaaf8c21d5a0025765de702b2e74d5c96fa547e47a5afe31d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Bandler_2022_Nature.zip::Bandler_2022_Nature_amygdala.h5ad",
+   "path": "unzipped/Bandler_2022_Nature/Bandler_2022_Nature_amygdala.h5ad",
+   "species": "mouse",
+   "n_cells": 1229,
+   "file_sha256": "5248d0f57ef8096aaaf8c21d5a0025765de702b2e74d5c96fa547e47a5afe31d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Bandler_2022_Nature.zip::Bandler_2022_Nature_embryo.h5ad",
+   "path": "unzipped/Bandler_2022_Nature/Bandler_2022_Nature_embryo.h5ad",
+   "species": "mouse",
+   "n_cells": 7926,
+   "file_sha256": "5248d0f57ef8096aaaf8c21d5a0025765de702b2e74d5c96fa547e47a5afe31d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Bandler_2022_Nature.zip::Bandler_2022_Nature_forebrain.h5ad",
+   "path": "unzipped/Bandler_2022_Nature/Bandler_2022_Nature_forebrain.h5ad",
+   "species": "mouse",
+   "n_cells": 65700,
+   "file_sha256": "5248d0f57ef8096aaaf8c21d5a0025765de702b2e74d5c96fa547e47a5afe31d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Bandler_2022_Nature.zip::Bandler_2022_Nature_striatum.h5ad",
+   "path": "unzipped/Bandler_2022_Nature/Bandler_2022_Nature_striatum.h5ad",
+   "species": "mouse",
+   "n_cells": 3700,
+   "file_sha256": "5248d0f57ef8096aaaf8c21d5a0025765de702b2e74d5c96fa547e47a5afe31d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Biddy_2018_Nature.h5ad",
+   "path": "Biddy_2018_Nature.h5ad",
+   "species": "mouse",
+   "n_cells": 18803,
+   "file_sha256": "65794dd99289c1e84ef4af67ceb630db5683ff1a0ec0dba490f1bdc0ad9ed352",
+   "time_points": [
+    "Day12",
+    "Day15",
+    "Day21",
+    "Day28",
+    "Day6",
+    "Day9"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_5FU_sample1_Mouse2_FO898-SC.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_5FU_sample1_Mouse2_FO898-SC.h5ad",
+   "species": "mouse",
+   "n_cells": 4073,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_5FU_sample2_Mouse1_SB133-SC.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_5FU_sample2_Mouse1_SB133-SC.h5ad",
+   "species": "mouse",
+   "n_cells": 4722,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_5FU_sample3_Control2_FO892-SC-1.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_5FU_sample3_Control2_FO892-SC-1.h5ad",
+   "species": "mouse",
+   "n_cells": 5960,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_5FU_sample4_Control1_FO892-SC-2.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_5FU_sample4_Control1_FO892-SC-2.h5ad",
+   "species": "mouse",
+   "n_cells": 6025,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_5FU_sample5_Control3_FO897-SC.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_5FU_sample5_Control3_FO897-SC.h5ad",
+   "species": "mouse",
+   "n_cells": 4832,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Bowling_2020_Cell.zip::Bowling_2020_Cell_EB.h5ad",
+   "path": "unzipped/Bowling_2020_Cell/Bowling_2020_Cell_EB.h5ad",
+   "species": "mouse",
+   "n_cells": 19056,
+   "file_sha256": "8a3665e0ae8db6eb7cb1f8d20093739b054e079edae34b1746360d494020501a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo1.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo1.h5ad",
+   "species": "mouse",
+   "n_cells": 7364,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo2.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo2.h5ad",
+   "species": "mouse",
+   "n_cells": 22666,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo3.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo3.h5ad",
+   "species": "mouse",
+   "n_cells": 12990,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo4.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo4.h5ad",
+   "species": "mouse",
+   "n_cells": 8399,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo5.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo5.h5ad",
+   "species": "mouse",
+   "n_cells": 12458,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo6.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo6.h5ad",
+   "species": "mouse",
+   "n_cells": 12309,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Chan_2019_Nature_embryo.zip::Chan_2019_Nature_embryo7.h5ad",
+   "path": "unzipped/Chan_2019_Nature_embryo/Chan_2019_Nature_embryo7.h5ad",
+   "species": "mouse",
+   "n_cells": 8917,
+   "file_sha256": "5a14c98652233460ccea58daa1f836952db878c3b308f561decb2964eb43af5d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Cheng_2023_Biorxiv.h5ad",
+   "path": "Cheng_2023_Biorxiv.h5ad",
+   "species": "human",
+   "n_cells": 157894,
+   "file_sha256": "57a4bd6f47a1884cb66aaee8ca7415fcbeb32b0b727bb0d0ce02ef1a28c6953a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Eyler_2020_GenomeBiology.h5ad",
+   "path": "Eyler_2020_GenomeBiology.h5ad",
+   "species": "human",
+   "n_cells": 3012,
+   "file_sha256": "4dc1a3ffd7185fad5b4d677ff18dcfa54f344734b06a6db265641a14f6b01521",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Fennell_2021_Nature.h5ad",
+   "path": "Fennell_2021_Nature.h5ad",
+   "species": "mouse",
+   "n_cells": 13496,
+   "file_sha256": "eaca64f9719cf50b3fccca78ef21dce09b3b4cd77787e5b512aba5f40078da17",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_Day15.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_Day15.h5ad",
+   "species": "human",
+   "n_cells": 10628,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_WholeOrgan.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_WholeOrgan.h5ad",
+   "species": "human",
+   "n_cells": 44275,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_pertur.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_pertur.h5ad",
+   "species": "human",
+   "n_cells": 14431,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_visium_S1.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_visium_S1.h5ad",
+   "species": "human",
+   "n_cells": 688,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_visium_S2.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_visium_S2.h5ad",
+   "species": "human",
+   "n_cells": 763,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "He_2022_NatureMethods.zip::He_2022_NatureMethods_visium_S3.h5ad",
+   "path": "unzipped/He_2022_NatureMethods/He_2022_NatureMethods_visium_S3.h5ad",
+   "species": "human",
+   "n_cells": 587,
+   "file_sha256": "e5a20b00be9104188895a2090e45ccb215b8fde6f773d06eac9c1944a5e0b211",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Hu_2022_NatureGenetics.h5ad",
+   "path": "Hu_2022_NatureGenetics.h5ad",
+   "species": "zebrafish",
+   "n_cells": 197258,
+   "file_sha256": "02265618a10ecdb66a417d34cab542849535c6ef1bbdc1721e087a50e49dd340",
+   "time_points": [
+    "30dpi",
+    "3dpi",
+    "7dpi",
+    "Ctrl"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Hurley_2020_CellStemCell.h5ad",
+   "path": "Hurley_2020_CellStemCell.h5ad",
+   "species": "human",
+   "n_cells": 15832,
+   "file_sha256": "8f750714629ae5e353cfe71bd58d0bdfd504b60ad8b1373909bceaa3c810f0cd",
+   "time_points": [
+    "D27"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Jindal_2023_NatureBiotechnology_LSK_RNA.h5ad",
+   "path": "Jindal_2023_NatureBiotechnology_LSK_RNA.h5ad",
+   "species": "mouse",
+   "n_cells": 61695,
+   "file_sha256": "c9d0350dad806ebfc0f22e01cef851cd5d419bb2bffdacd7abec99f49d9167e3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Jindal_2023_NatureBiotechnology_iEP_RNA.h5ad",
+   "path": "Jindal_2023_NatureBiotechnology_iEP_RNA.h5ad",
+   "species": "mouse",
+   "n_cells": 226614,
+   "file_sha256": "42dd12da8fc51dc04e8920f8faaf1ca52d9eef27bfceae3e0dc2d0603b1e87d4",
+   "time_points": [
+    "12",
+    "21",
+    "3"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Kim_2020_CellReports.h5ad",
+   "path": "Kim_2020_CellReports.h5ad",
+   "species": "mouse",
+   "n_cells": 1113,
+   "file_sha256": "f5100adc3057dd462637af855d50932fc46f35860bf248f57e963d99af89ada6",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Li_2023_Cell.h5ad",
+   "path": "Li_2023_Cell.h5ad",
+   "species": "mouse",
+   "n_cells": 10802,
+   "file_sha256": "d26c417f400f3332e4374793529ebc4c756d27e94ac2f04afb2ecd8bb0fc37f4",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Marsolier_2022_NatureGenetics_Persister.h5ad",
+   "path": "Marsolier_2022_NatureGenetics_Persister.h5ad",
+   "species": "human",
+   "n_cells": 36966,
+   "file_sha256": "beffbcee8ecad7af008a6fcea09471ca79acf8125c356d0d11bb5a836b8846d1",
+   "time_points": [
+    "171",
+    "202",
+    "214",
+    "33",
+    "50",
+    "67",
+    "77",
+    "naive"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Miller_2022_NatureBiotechnology.h5ad",
+   "path": "Miller_2022_NatureBiotechnology.h5ad",
+   "species": "human",
+   "n_cells": 9346,
+   "file_sha256": "e567344169c53deaa1c056f7bb7a01abb2bff3d79f1cd7c04c2e453388c4377d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Oren_2021_Nature.h5ad",
+   "path": "Oren_2021_Nature.h5ad",
+   "species": "human",
+   "n_cells": 56419,
+   "file_sha256": "4ec338d73b8fbb388a57a220eb586b2817740046a68c282cb4e83f80c02ea748",
+   "time_points": [
+    "0",
+    "14",
+    "3",
+    "7"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Pei_2020_CellStemCell.zip::Pei_2020_CellStemCell_TPE13.h5ad",
+   "path": "unzipped/Pei_2020_CellStemCell/Pei_2020_CellStemCell_TPE13.h5ad",
+   "species": "mouse",
+   "n_cells": 21388,
+   "file_sha256": "4dad96a453672db6c5bc04d9b45895abf6e82ad4750aa30c3668906d4c4d2710",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Pei_2020_CellStemCell.zip::Pei_2020_CellStemCell_TPE4.h5ad",
+   "path": "unzipped/Pei_2020_CellStemCell/Pei_2020_CellStemCell_TPE4.h5ad",
+   "species": "mouse",
+   "n_cells": 21335,
+   "file_sha256": "4dad96a453672db6c5bc04d9b45895abf6e82ad4750aa30c3668906d4c4d2710",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Pei_2020_CellStemCell.zip::Pei_2020_CellStemCell_TPE6.h5ad",
+   "path": "unzipped/Pei_2020_CellStemCell/Pei_2020_CellStemCell_TPE6.h5ad",
+   "species": "mouse",
+   "n_cells": 21250,
+   "file_sha256": "4dad96a453672db6c5bc04d9b45895abf6e82ad4750aa30c3668906d4c4d2710",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Pei_2020_CellStemCell.zip::Pei_2020_CellStemCell_TPE9.h5ad",
+   "path": "unzipped/Pei_2020_CellStemCell/Pei_2020_CellStemCell_TPE9.h5ad",
+   "species": "mouse",
+   "n_cells": 18563,
+   "file_sha256": "4dad96a453672db6c5bc04d9b45895abf6e82ad4750aa30c3668906d4c4d2710",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Quinn_2021_Science.zip::Quinn_2021_Science_100k.h5ad",
+   "path": "unzipped/Quinn_2021_Science/Quinn_2021_Science_100k.h5ad",
+   "species": "human",
+   "n_cells": 5806,
+   "file_sha256": "2b7b30c5ac164aed42e6c50fd45e9905519b147a579a198c4d4945857321f6d5",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Quinn_2021_Science.zip::Quinn_2021_Science_10k.h5ad",
+   "path": "unzipped/Quinn_2021_Science/Quinn_2021_Science_10k.h5ad",
+   "species": "human",
+   "n_cells": 2541,
+   "file_sha256": "2b7b30c5ac164aed42e6c50fd45e9905519b147a579a198c4d4945857321f6d5",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Quinn_2021_Science.zip::Quinn_2021_Science_30k.h5ad",
+   "path": "unzipped/Quinn_2021_Science/Quinn_2021_Science_30k.h5ad",
+   "species": "human",
+   "n_cells": 17189,
+   "file_sha256": "2b7b30c5ac164aed42e6c50fd45e9905519b147a579a198c4d4945857321f6d5",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Quinn_2021_Science.zip::Quinn_2021_Science_5k.h5ad",
+   "path": "unzipped/Quinn_2021_Science/Quinn_2021_Science_5k.h5ad",
+   "species": "human",
+   "n_cells": 37814,
+   "file_sha256": "2b7b30c5ac164aed42e6c50fd45e9905519b147a579a198c4d4945857321f6d5",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Raj_2018_NatureBiotechnology.h5ad",
+   "path": "Raj_2018_NatureBiotechnology.h5ad",
+   "species": "zebrafish",
+   "n_cells": 58492,
+   "file_sha256": "7717b658bd323b9768ea4c0e9e0377a027978055237c1b91ecb57ad717c20bda",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_RNA.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_RNA.h5ad",
+   "species": "mouse",
+   "n_cells": 62388,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "P11",
+    "P12",
+    "P14"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V10.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V10.h5ad",
+   "species": "mouse",
+   "n_cells": 3805,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V11.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V11.h5ad",
+   "species": "mouse",
+   "n_cells": 3696,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V12.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V12.h5ad",
+   "species": "mouse",
+   "n_cells": 3488,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V13.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V13.h5ad",
+   "species": "mouse",
+   "n_cells": 3653,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V14.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V14.h5ad",
+   "species": "mouse",
+   "n_cells": 3495,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V15.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V15.h5ad",
+   "species": "mouse",
+   "n_cells": 3510,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V16.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V16.h5ad",
+   "species": "mouse",
+   "n_cells": 3590,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Ratz_2022_NatureNeuroscience.zip::Ratz_2022_NatureNeuroscience_spatial_V9.h5ad",
+   "path": "unzipped/Ratz_2022_NatureNeuroscience/Ratz_2022_NatureNeuroscience_spatial_V9.h5ad",
+   "species": "mouse",
+   "n_cells": 3509,
+   "file_sha256": "8084f14bfe329385e29922107ff4091f5b29e3bec9aa920745e1a6a6b11accb3",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Rodriguez-Fraticelli_2020_Nature_batch0.h5ad",
+   "path": "Rodriguez-Fraticelli_2020_Nature_batch0.h5ad",
+   "species": "mouse",
+   "n_cells": 16976,
+   "file_sha256": "848c56f88fe2fdc1f80c889be3ffd6e8bd7bddc366daa2f249ef952eceafc2b1",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Rodriguez-Fraticelli_2020_Nature_batch1.h5ad",
+   "path": "Rodriguez-Fraticelli_2020_Nature_batch1.h5ad",
+   "species": "mouse",
+   "n_cells": 10375,
+   "file_sha256": "1619f8f9e297b8fc947a4912e13beaaf4832e194b38ca723c5e573b65ff3f8f8",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Rodriguez-Fraticelli_2020_Nature_batch2.h5ad",
+   "path": "Rodriguez-Fraticelli_2020_Nature_batch2.h5ad",
+   "species": "mouse",
+   "n_cells": 4845,
+   "file_sha256": "bfdca75db07c31d6a7469971870bcd28c101993c9376268a8f649b49849d7f8d",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_1.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_1.h5ad",
+   "species": "human",
+   "n_cells": 1973,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": [
+    "0days",
+    "14days",
+    "7days"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_2.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_2.h5ad",
+   "species": "human",
+   "n_cells": 4173,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": [
+    "0days",
+    "5days"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_3.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_3.h5ad",
+   "species": "human",
+   "n_cells": 6143,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": [
+    "0days",
+    "5days"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_TRAIL.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1ER_F12_clone_TRAIL.h5ad",
+   "species": null,
+   "n_cells": null,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": null,
+   "linear_expression": null
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1E_E7_clone.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1E_E7_clone.h5ad",
+   "species": "human",
+   "n_cells": 4711,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": [
+    "0days",
+    "10days",
+    "5days"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Shlyakhtina_2023_NatureCommunications.zip::Shlyakhtina_2023_NatureCommunications_HA1E_E7_clone_RAS.h5ad",
+   "path": "unzipped/Shlyakhtina_2023_NatureCommunications/Shlyakhtina_2023_NatureCommunications_HA1E_E7_clone_RAS.h5ad",
+   "species": "human",
+   "n_cells": 1464,
+   "file_sha256": "5c18a2d78ba2ef21d5cfaa4c75e44a06da444a42fb61f933b80c40a5e6dca8de",
+   "time_points": [
+    "0days",
+    "5days"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Simeonov_2021_CancerCell_Mouse1.h5ad",
+   "path": "Simeonov_2021_CancerCell_Mouse1.h5ad",
+   "species": "mouse",
+   "n_cells": 16861,
+   "file_sha256": "973cb40393f502b258faec0289ab9a2da0cddb369adc1168fbe4a77d388f8f2b",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Simeonov_2021_CancerCell_Mouse2.h5ad",
+   "path": "Simeonov_2021_CancerCell_Mouse2.h5ad",
+   "species": "mouse",
+   "n_cells": 19899,
+   "file_sha256": "06ca8ea64a9c6773a0f91d8f12282b1825bd57daf09ec78d05bbe96051ac120a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Spanjaard_2018_NatureBiotechnology.h5ad",
+   "path": "Spanjaard_2018_NatureBiotechnology.h5ad",
+   "species": "zebrafish",
+   "n_cells": 71866,
+   "file_sha256": "6e5012ff169f28f656025f644e76f90dc9fc17a74d257eda597046c90a1a8baf",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Velten_2021_NatureCommunications.h5ad",
+   "path": "Velten_2021_NatureCommunications.h5ad",
+   "species": "human",
+   "n_cells": 5228,
+   "file_sha256": "328c415b6811237aad47387349d5417379005342a02e387e0d32099a56622264",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Wagner_2018_Science.h5ad",
+   "path": "Wagner_2018_Science.h5ad",
+   "species": "zebrafish",
+   "n_cells": 26744,
+   "file_sha256": "f867c07e3f3d46b1541c42cdc5e56b7c49502442cd0a57bb318ceecb6d2a648a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Weber_2023_Biorxiv.h5ad",
+   "path": "Weber_2023_Biorxiv.h5ad",
+   "species": "mouse",
+   "n_cells": 31851,
+   "file_sha256": "7d3caa80ee583f1bd1bd4d7a232c860f5e04b0903ce131aaafe3440cff164f56",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Wei_2020_GenomeResearch.h5ad",
+   "path": "Wei_2020_GenomeResearch.h5ad",
+   "species": "unknown",
+   "n_cells": 114,
+   "file_sha256": "64c47daf815cc6a3ac5def39855efb7d93419eb356ed9acfbb655ac6e79b978f",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Weinreb_2020_Science.h5ad",
+   "path": "Weinreb_2020_Science.h5ad",
+   "species": "mouse",
+   "n_cells": 49116,
+   "file_sha256": "588409cf7ed545ec212e1fa8471b159b7f89b40e3730b8544c42df483788f90c",
+   "time_points": [
+    "2",
+    "4",
+    "6"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Old1_BMMC_HSPC.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Old1_BMMC_HSPC.h5ad",
+   "species": "human",
+   "n_cells": 14917,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Old2_BMMC_HSPC.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Old2_BMMC_HSPC.h5ad",
+   "species": "human",
+   "n_cells": 17310,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Young1_All_T1.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Young1_All_T1.h5ad",
+   "species": "human",
+   "n_cells": 18585,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Young1_All_T2.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Young1_All_T2.h5ad",
+   "species": "human",
+   "n_cells": 25442,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Young1_HSC_T1T2.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Young1_HSC_T1T2.h5ad",
+   "species": "human",
+   "n_cells": 5393,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": null
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Young2_All.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Young2_All.h5ad",
+   "species": "human",
+   "n_cells": 29414,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Weng_2024_Nature.zip::Weng_2024_Nature_Young2_HSC.h5ad",
+   "path": "unzipped/Weng_2024_Nature/Weng_2024_Nature_Young2_HSC.h5ad",
+   "species": "human",
+   "n_cells": 3703,
+   "file_sha256": "a3c8576ad0d9d5fb518699eac9bd6dca1cdd97d69d28e1afeecfa86071054b93",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse1.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse1.h5ad",
+   "species": "mouse",
+   "n_cells": 312,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse2.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse2.h5ad",
+   "species": "mouse",
+   "n_cells": 302,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse3.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse3.h5ad",
+   "species": "mouse",
+   "n_cells": 303,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse4.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse4.h5ad",
+   "species": "mouse",
+   "n_cells": 308,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse5.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse5.h5ad",
+   "species": "mouse",
+   "n_cells": 342,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse6.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse6.h5ad",
+   "species": "mouse",
+   "n_cells": 346,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse7.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse7.h5ad",
+   "species": "mouse",
+   "n_cells": 318,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Wojtowicz_2023_GenomeBiology.zip::Wojtowicz_2023_GenomeBiology_mouse8.h5ad",
+   "path": "unzipped/Wojtowicz_2023_GenomeBiology/Wojtowicz_2023_GenomeBiology_mouse8.h5ad",
+   "species": "mouse",
+   "n_cells": 355,
+   "file_sha256": "08d2953f88ed65bf1a16f5c22fac20edf53b896f7bb0c6c7903eb373b752f3c2",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Xie_2023_NatureMethods_E11_pandaCREST.h5ad",
+   "path": "Xie_2023_NatureMethods_E11_pandaCREST.h5ad",
+   "species": "mouse",
+   "n_cells": 13632,
+   "file_sha256": "1188d03dbd9f23a038d06e242c75b6eaa7ff5d14f5f87947aa72c4ac0994ee20",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Xie_2023_NatureMethods_E11_snapCREST.h5ad",
+   "path": "Xie_2023_NatureMethods_E11_snapCREST.h5ad",
+   "species": "mouse",
+   "n_cells": 25331,
+   "file_sha256": "4120e9c98b4ca0b98bbdb372807b4acfa6a51e096134088b8b139660c2bff740",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Xie_2023_NatureMethods_E15.h5ad",
+   "path": "Xie_2023_NatureMethods_E15.h5ad",
+   "species": "mouse",
+   "n_cells": 68551,
+   "file_sha256": "85a63b955bdee043f81a32b82860fa2b26e4589b960d2026cde2021150bd7ffe",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Xie_2023_NatureMethods_Organoid.h5ad",
+   "path": "Xie_2023_NatureMethods_Organoid.h5ad",
+   "species": "mouse",
+   "n_cells": 34261,
+   "file_sha256": "e41bae7e22ffac4b66b943c3804c379bd686e5c85424d40cd983d9d1e686966e",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "Yang_2022_Cell.h5ad",
+   "path": "Yang_2022_Cell.h5ad",
+   "species": "mouse",
+   "n_cells": 104197,
+   "file_sha256": "7a6f557e6130ddd45e6a2d4738a9785dc4d7101e623318fbdfa6e460ecd83394",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "counts"
+    ]
+   }
+  },
+  {
+   "label": "Yao_2017_CellStemCell.h5ad",
+   "path": "Yao_2017_CellStemCell.h5ad",
+   "species": "human",
+   "n_cells": 315,
+   "file_sha256": "bc53ca8b580d09c0bff3850ca11bb431b8addc08e351607a7df01bf151ca95fa",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "linear-scaled"
+    ]
+   }
+  },
+  {
+   "label": "You_2023_CellStemCell_Stage_I.h5ad",
+   "path": "You_2023_CellStemCell_Stage_I.h5ad",
+   "species": "human",
+   "n_cells": 25565,
+   "file_sha256": "25b1fe6d17c00af948bcb638251c7f81de8a5b1f6575b2246004e60166269c8f",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "You_2023_CellStemCell_Stage_II.h5ad",
+   "path": "You_2023_CellStemCell_Stage_II.h5ad",
+   "species": "human",
+   "n_cells": 71669,
+   "file_sha256": "eab23c6cfcc3be61676914c69ddce240e1ab2614cb222568678de540dffb347e",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "You_2023_CellStemCell_Stage_III.h5ad",
+   "path": "You_2023_CellStemCell_Stage_III.h5ad",
+   "species": "human",
+   "n_cells": 44878,
+   "file_sha256": "02e52f56450f0f14510002280b6dbecc8e7f095b2bc9f43de8afe9bd70ba446c",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  },
+  {
+   "label": "You_2023_CellStemCell_Stage_IV.h5ad",
+   "path": "You_2023_CellStemCell_Stage_IV.h5ad",
+   "species": "human",
+   "n_cells": 18711,
+   "file_sha256": "e9010c25e108ec002df9f30c648a27b7b7384af8d7805ec3e8bb977b51fb4b5a",
+   "time_points": [
+    "single (no time column)"
+   ],
+   "linear_expression": {
+    "chosen": [
+     "X",
+     "lognormalize"
+    ]
+   }
+  }
+ ]
+}

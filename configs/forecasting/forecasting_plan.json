@@ -1,0 +1,4 @@
+{
+ "design": "population forecasting in the shared encoder space: LARRY, Veres and ZESTA encoded once with the shared encoder; the pretrained model and the model trained from scratch fine-tuned with the accepted commands (experiments.forecasting.accepted_commands), three seeds; the snapshot baselines retrained in the same space with their accepted commands (experiments.baselines.accepted_commands); one joint scoring per study (energy distance on common supports, MMD as a secondary metric) with the naive references",
+ "read_by": "experiments.forecasting.output_adapter (collect in the shared space): its sha256 is recorded in results.json as plan_sha256 when the file exists; no key is read"
+}

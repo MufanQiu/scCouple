@@ -1,0 +1,154 @@
+{
+ "item": "Extended Data Fig. 6",
+ "page": "edfig6.pdf",
+ "output": "out/edN/edfig6_f_v2_on_a76fa8a.pdf",
+ "steps": [
+  {
+   "script": "edN/copy_edN_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "replay/make_folders.py",
+   "args": [
+    "data/fig6N_newchain",
+    "review"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/copy_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig6N/export_kit_v2_newchain.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/export_table1_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/export_ed6_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/panel_ed6_a_nc1.R",
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "edN/panel_ed6_a_nc2.R"
+  },
+  {
+   "script": "edN/panel_ed6_b_nc1.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edN/panel_ed6_d_nc1.R",
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "edN/panel_ed6_c_nc1.R",
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "edN/panel_ed6_e_nc2.R",
+   "kind": "panel",
+   "panel": "e"
+  },
+  {
+   "script": "edN/panel_ed6_h_nc1.R",
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "edN/panel_ed6_f_nc1.R",
+   "kind": "panel",
+   "panel": "g"
+  },
+  {
+   "script": "edN/panel_ed6_g_nc1.R",
+   "kind": "panel",
+   "panel": "h"
+  },
+  {
+   "script": "edN/page_edN_v2.py",
+   "args": [
+    "scripts/edN/edfig6_v3.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edN/page/edfig6_v3"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "edN/panel_ed6_h_nc2.R",
+   "env": {
+    "H_METHOD": "round0",
+    "H_YTITLE": "1",
+    "C_PW": "34.5",
+    "C_XB": "-0.44,0.72",
+    "C_YB": "-0.36,0.49",
+    "C_KMAX": "0",
+    "C_NAME": "ed6_h_nc2b_round0"
+   },
+   "kind": "panel",
+   "panel": "h"
+  },
+  {
+   "script": "edN/panel_ed6_h_nc2.R",
+   "env": {
+    "H_METHOD": "wot",
+    "H_YTITLE": "0",
+    "C_PW": "34.5",
+    "C_XB": "-0.62,0.9",
+    "C_YB": "-0.36,0.49",
+    "C_KMAX": "0",
+    "C_NAME": "ed6_h_nc2b_wot"
+   },
+   "kind": "panel",
+   "panel": "h"
+  },
+  {
+   "script": "edN/page_ed6_h_v1.py",
+   "kind": "in_place",
+   "base": "out/edN/page/edfig6_v3_aligned_v2.pdf"
+  },
+  {
+   "script": "edN/page_ed6_h_v2.py",
+   "kind": "in_place",
+   "base": "out/edN/page/edfig6_v3_aligned_v2.pdf"
+  },
+  {
+   "script": "edN/panel_ed6_a_nc2.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edN/page_ed6_a_v1.py",
+   "kind": "in_place",
+   "base": "out/edN/edfig6_h_v2_on_ef460f1.pdf"
+  },
+  {
+   "script": "edN/export_ed6_g_v2.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/panel_ed6_celltag_v3.R",
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "edN/page_ed6_f_v2.py",
+   "kind": "in_place",
+   "base": "out/edN/edfig6_a_v1_on_7f0ea9d.pdf"
+  }
+ ],
+ "pixel_note": "103 pixels differ (0.002 %), at most by 2 levels of 255, in three clusters at the ends of the light grey shuffle-range bars of panel d (x 45 to 55 mm, y 98 to 109 mm). Of the page's 13,737 vector shapes, 49 have a box with one edge 0.004 pt from the reference's, a rounding difference in the coordinates the R graphics device writes: 43 tiles of a (two of them grey), which change no pixel, and six shapes of d, among them the light grey bars that hold the differing pixels. All text and both rasters (a's key ramps) are the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails. The checks of the base page in page_ed6_h_v1.py, page_ed6_h_v2.py, page_ed6_a_v1.py and page_ed6_f_v2.py now check that the previous step's page is there, and panel_ed6_h_nc2.R's check of the revision of values.json records the file it read (README, 'Changed gates'). page_ed6_h_v1.py fails one of its own checks (WOT's canvas ends 0.002 mm past the page edge, the reason for v2) and is let through on that check only; v1 is run for its two panel exports, which v2 reuses. page_ed6_f_v2.py's check against its list of in-place edits is recorded as skipped: the list already holds this step's own edit, so against the base page alone the check reports the edit as lost. These page scripts write their checks as JSON, which the replay's gate count (CSV tables) does not read."
+}

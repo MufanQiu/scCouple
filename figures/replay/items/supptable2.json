@@ -1,0 +1,20 @@
+{
+ "item": "Supplementary Table 2",
+ "page": "supptable2.pdf",
+ "output": "out/supp/page/supptable2_v2.pdf",
+ "steps": [
+  {
+   "script": "supp/export_supp_v2.py",
+   "args": [
+    "2"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "supp/build_supp2_v2.py",
+   "kind": "page"
+  }
+ ],
+ "pixel_note": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools.",
+ "gate_note": "No row fails."
+}

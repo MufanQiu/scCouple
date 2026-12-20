@@ -1,0 +1,4 @@
+{
+ "design": "frozen generators with a small output adapter trained on their output, in the earlier encoder space: the pretrained and a randomly initialized backbone, the same adapter grid and budget, a training-cell bootstrap",
+ "read_by": "experiments.forecasting.output_adapter (collect with PROBE_SPACE unset): its sha256 is recorded in results.json as plan_sha256 when the file exists; no key is read"
+}

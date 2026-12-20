@@ -1,0 +1,28 @@
+{
+ "question": "does pretraining help population forecasting on time courses that the main benchmarks do not use, under the protocol of the Veres and ZESTA benchmarks?",
+ "read_by": "experiments.forecasting.further_time_courses (prep, mosta-prep: drop_rules.thresholds; plan --design stores the whole file as the plan's design)",
+ "drop_rules": {
+  "time_points": "a study is dropped if fewer than three time points keep at least 100 test cells after quality control (100 is about ZESTA's smallest accepted time point, 113 test bins at 5.25 hpf; Veres's smallest is 713); a time point below it stays in the series",
+  "coverage": "a study is dropped if the vocabulary slots it fills are below half of the smaller of Veres and ZESTA (9547 -> 4774), or if the median per-cell share of counts on mapped genes is below half of the smaller of the two (0.558 -> 0.279)",
+  "thresholds": {
+   "min_test_cells": 100,
+   "min_slots": 4773.5,
+   "min_count_share": 0.27878804671715335
+  },
+  "reference_coverage": {
+   "veres": {
+    "vocabulary_slots_filled": 13715,
+    "share_of_counts_mapped_cell_median": 0.87251249968783,
+    "share_of_genes_mapped": 0.8468318540433925,
+    "source_genes": 16224
+   },
+   "zesta": {
+    "vocabulary_slots_filled": 9547,
+    "share_of_counts_mapped_cell_median": 0.5575760934343067,
+    "share_of_genes_mapped": 0.36363977767763256,
+    "source_genes": 26628
+   }
+  },
+  "when": "the thresholds were fixed after the audit had counted cells and genes, before any training, prediction or score of these studies"
+ }
+}

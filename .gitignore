@@ -1,0 +1,16 @@
+# Local copies of the released files, outputs of the runs and checkouts of the baselines' code
+/downloads/
+/work/
+/third_party/
+# BranchSBM data files read by the core package's adapter (experiments/data/fetch_branchsbm.py)
+/3rdparty/
+# Environments
+/.venv/
+/.env-figures/
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/

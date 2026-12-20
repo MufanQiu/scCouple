@@ -1,0 +1,21 @@
+{
+ "rule": "learning rate of the fine-tunes chosen on validation, the same way for the pretrained model and the model trained from scratch",
+ "read_by": "experiments.forecasting.pipeline (finetune-plan, finetune-select): when this file exists, the fine-tunes are planned as a selection (part select) followed by the final runs (part final); its content is copied into the plans and the selection records",
+ "grid": {
+  "lr": [
+   0.0001,
+   0.0003,
+   0.001
+  ],
+  "shared": "the same three values for both models on every study"
+ },
+ "composition_term": "off (no --lambda-comp) for both models on every study; the accepted command is normalized by dropping --lambda-comp and its memory-only option --two-pass-backward-rows",
+ "selection": {
+  "runs": "seed 0, one run per grid value: the accepted fine-tuning command with --lr replaced, normalized as above, everything else unchanged (including --checkpoint-updates 250 500 1000 2000)",
+  "metric": "best validation energy (val_energy_standardized_mean on the validation cells) recorded in results.json",
+  "rule": "the lowest value is selected; no tie band; a run that ends with a non-finite loss or fails is not selectable; a value at the edge of the grid is reported as such"
+ },
+ "final_runs": "seeds 1 and 2 at the selected learning rate; seed 0 is the selection run at that value (the same command)",
+ "unchanged": "batch 512, K 8, at most 20,000 updates, validation every 100 updates, selection after the warm-up of 1,000 updates, the pretrained initialization, the joint scoring and the references",
+ "downstream": "the data-amount runs and the held-out time-point folds use each model's selected learning rate of the study, without a new selection"
+}

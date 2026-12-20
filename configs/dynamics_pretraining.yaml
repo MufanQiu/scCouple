@@ -1,0 +1,158 @@
+# Corpus and dynamics-pretraining configuration read by the core entry point
+#   python -m cellworldmodel.script.run_foundation train-foundation-dynamics --config configs/dynamics_pretraining.yaml ...
+# Paths are relative to the repository root (the default work directory is work/): output_root holds the corpus
+# catalog (catalog/), the reference Stage-1 VAE (vae/) and the transition index (dynamics/); data_root holds the
+# processed corpus h5ad files listed in corpus/dynamics_files.tsv of the dataset repository; gene_vocab.source is the
+# mouse-human 1:1 ortholog table that defines the 16,485-gene vocabulary.
+output_root: work/foundation_corpus
+data_root: work/foundation_corpus/h5ad
+
+gene_vocab:
+  source: work/foundation_corpus/orthologs/mouse_human_1to1.parquet
+  canonical_order: mouse_unified_order_filtered
+
+splits:
+  split_seed: 42
+  split_ratios: [0.7, 0.1, 0.2]
+  strict_zero_shot:
+    heldout_families: [GSE275562, GSE140802]
+    external: [Norman, Weinreb]
+
+vae:
+  policy: vae_b_log1p_normal
+  batch_strategy: b2_encoder_nobatch_decoder_residual
+  smoke_batch_strategies: [b2_encoder_nobatch_decoder_residual, b3_none, b1_leaf_dataset]
+  latent_dims: [128, 256]
+  hidden_dim: 512
+  n_layers: 3
+  batch_size: 4096
+  smoke_batch_size: 256
+  max_epochs: 100
+  smoke_epochs: 10
+  smoke_steps: 200
+  qc_sample_size: 2048
+  throughput_batch_sizes: [1024, 2048, 4096]
+  throughput_steps: 50
+  throughput_latent_dims: [128, 256]
+  throughput_batch_strategies: [b1_leaf_dataset]
+  embedding_eval_sample_size: 10000
+  embedding_eval_batch_size: 512
+  full_name: scvi1024_l128_nogse140802_vae2
+  full_architecture: strict_scvi1024
+  full_latent_dim: 128
+  full_batch_strategy: b2_encoder_nobatch_decoder_residual
+  full_batch_size: 2048
+  full_epochs: 2
+  latent_cache_splits: [train, val, test]
+  latent_cache_batch_size: 512
+  latent_cache_shard_size: 50000
+  arch_search:
+    - name: mlp512_l128
+      architecture: mlp512
+      latent_dim: 128
+      batch_strategy: b1_leaf_dataset
+      batch_size: 4096
+      steps: 2000
+    - name: mlp512_l256
+      architecture: mlp512
+      latent_dim: 256
+      batch_strategy: b1_leaf_dataset
+      batch_size: 4096
+      steps: 2000
+    - name: scvi1024_l128
+      architecture: scvi_fclayers1024
+      latent_dim: 128
+      batch_strategy: b1_leaf_dataset
+      batch_size: 2048
+      steps: 2000
+    - name: scvi1024_l256
+      architecture: scvi_fclayers1024
+      latent_dim: 256
+      batch_strategy: b1_leaf_dataset
+      batch_size: 2048
+      steps: 2000
+    - name: resmlp1024_l256
+      architecture: resmlp1024
+      latent_dim: 256
+      batch_strategy: b1_leaf_dataset
+      batch_size: 2048
+      steps: 2000
+    - name: state_token_l128
+      architecture: state_token_small
+      latent_dim: 128
+      batch_strategy: b1_leaf_dataset
+      batch_size: 256
+      steps: 1000
+    - name: state_token_l256
+      architecture: state_token_small
+      latent_dim: 256
+      batch_strategy: b1_leaf_dataset
+      batch_size: 256
+      steps: 1000
+  leaf_sampling_alpha: 0.5
+
+dynamics:
+  experiment: g2a_m10_wdit_time2vecu_lowfreqcurl_uncertainty_adamw
+  controls:
+    - g2a_m10_wdit_time2vecu_lowfreqcurl_adamw
+    - g2a_m10_md_adamw
+  dit_size: small
+  transition_pairs: all_ordered
+  max_steps: 100000
+  smoke_steps: 20000
+  pretrain_epoch_equivalent: 2
+  batch_size: 1024
+  K: 8
+  lr: 0.0003
+  static_objective: static_dit_reconstruction
+  temporal_objective: temporal_dynamics
+  static_name: nogse140802_staticdit2
+  temporal_name: nogse140802_dynamicsdit2
+
+perturbation:
+  norman_path: 3rdparty/scDFM/data/norman/norman.h5ad
+  split_method: additive
+  max_steps: 1000
+  batch_size: 256
+  action_dim: 64
+  action_encoder: geneset_deepset_v1
+  gears_downstream_steps: 4000
+  gears_downstream_batch_size: 256
+  eval_every: 200
+  allow_unknown_batch: false
+  arms: [vae2_only, vae2_staticdit2, vae2_dynamicsdit2]
+
+gears:
+  downstream_python: .venv/blackwell-torch/bin/python
+  hybrid_dir: output/foundation/gears_downstream_hybrid_bw
+  foundation_embedding_prefix: output/gears/norman_simulation_seed1_foundation_emb
+  foundation_embedding_mode: replace
+  foundation_embedding_epochs: 20
+  foundation_embedding_arms: [vae, static, dynamics]
+
+resources:
+  cpus: 12
+  mem_mb: 120000
+  vae_smoke_mem_mb: 60000
+  runtime_min: 240
+  vae_full_runtime_min: 120
+  vae_smoke_runtime_min: 120
+  vae_arch_runtime_min: 180
+  dynamics_runtime_min: 120
+  dynamics_mem_mb: 60000
+  perturbation_mem_mb: 60000
+  gears_downstream_runtime_min: 360
+  gears_foundation_embedding_runtime_min: 240
+  gears_downstream_mem_mb: 60000
+  gears_foundation_embedding_mem_mb: 60000
+  latent_cache_runtime_min: 120
+  latent_cache_mem_mb: 60000
+  gres: gpu:1
+
+wandb:
+  enabled: true
+  project: CellWorldModel
+  entity: null
+  group: foundation_nogse140802
+  tags: foundation,wdit,clean_holdout,nogse140802
+  mode: online

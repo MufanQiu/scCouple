@@ -1,0 +1,13 @@
+{
+ "item": "Supplementary Fig. 2",
+ "page": "suppfig2.pdf",
+ "output": "out/supp/page/suppfig2.pdf",
+ "steps": [
+  {
+   "script": "supp/build_suppfig2.py",
+   "kind": "page"
+  }
+ ],
+ "pixel_note": "No differing pixel at 300 dpi (MuPDF 1.28.2).",
+ "gate_note": "No gate row fails."
+}

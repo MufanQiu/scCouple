@@ -1,0 +1,21 @@
+{
+ "rule": "every fine-tune of both models runs the full budget without early stopping, and the learning-rate selection is redone under this rule",
+ "read_by": "experiments.forecasting.pipeline (finetune-plan --part nsselect / nsfinal / nsr22 / nsfold, finetune-select --ns): when this file exists, these parts may be planned; its content is copied into the plans and the selection records",
+ "command": "the planned command of each run (normalized as in learning_rate_selection.json) without --early-stopping-patience 2000 --early-stopping-min-delta 9e-06",
+ "budget": "20,000 updates for every run (the planned --epochs)",
+ "checkpoint": "the checkpoint with the best validation energy (val_energy_standardized_mean on the validation cells, every 100 updates) after the warm-up (selection starts at update 1,000), restored at the end",
+ "scope": "every fine-tune of both models on LARRY, Veres and ZESTA: the selection and final runs, the LARRY day-4 data-amount runs and the held-out time-point folds",
+ "unchanged": "the learning-rate grid {1e-4, 3e-4, 1e-3}, batch 512, K 8, validation every 100 updates, --checkpoint-updates 250 500 1000 2000 in the selection and final runs, the pretrained initialization, the scoring and the references",
+ "reused_runs": {
+  "selection": [
+   "from scratch, Veres, lr 1e-3",
+   "from scratch, ZESTA, lr 1e-3",
+   "pretrained, Veres, lr 3e-4"
+  ],
+  "final": [
+   "from scratch, Veres, seed 2, lr 1e-4",
+   "pretrained, Veres, seed 2, lr 3e-4"
+  ],
+  "why": "these runs reached the full budget under the command with early stopping (it never fired), so their training and selected checkpoint are what this rule defines; the driver lists them in NOSTOP_REUSED_SELECTION and NOSTOP_FULL_FINALS"
+ }
+}

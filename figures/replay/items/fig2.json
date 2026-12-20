@@ -1,0 +1,62 @@
+{
+ "item": "Fig. 2",
+ "page": "fig2.pdf",
+ "output": "out/fig2N/page/fig2N_page_v3_aligned_v2_300dpi.pdf",
+ "steps": [
+  {
+   "script": "fig2R/export_fig2R.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig2N/panel_a_v1.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "fig2N/panel_b_v3.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "fig2N/panel_c_v2b.R",
+   "env": {
+    "C_DRY": "1"
+   },
+   "kind": "export"
+  },
+  {
+   "script": "fig2N/panel_d_v2b.R",
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "fig2N/panel_c_v2b.R",
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "fig2N/panel_e_v2.R",
+   "kind": "panel",
+   "panel": "e"
+  },
+  {
+   "script": "fig2N/panel_f_v2.R",
+   "kind": "panel",
+   "panel": "f"
+  },
+  {
+   "script": "fig2N/page_fig2N_v3.py",
+   "kind": "page"
+  },
+  {
+   "script": "fig2N/export_fig2N_v3_aligned.py",
+   "kind": "page_export"
+  },
+  {
+   "script": "fig2N/export_fig2N_v3_cap300.py",
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "680 pixels differ (0.016 %). Nine of the page's 1,293 vector shapes (bars of panel c and one box of its key) have one edge 0.003 to 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes; where such an edge lies on a pixel boundary, its 0.5-pt rim falls on the next pixel column or row (305 pixels, by up to 13 levels of 255). The other 375 pixels differ by at most 8 levels at the edges of labels (font rasterisation). The map of panel d, the page's one raster, does not differ. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "One row fails without stopping: the page before the resolution cap holds panel d's map at 600 dpi (export_fig2N_v3_aligned.py, 'rasters at most 300 dpi'); the next step caps it at 300 dpi and its own table passes. No value gate fails."
+}

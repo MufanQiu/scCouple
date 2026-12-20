@@ -1,0 +1,26 @@
+{
+ "addition": "EMT and RENGE added to the further time courses after their download, with the main protocol unchanged",
+ "read_by": "experiments.forecasting.further_time_courses (prep: stored whole as the design of plan-emt.json and plan-renge.json; its path is recorded in the drop-rule decisions)",
+ "data": {
+  "emt": {
+   "source": "GEO GSE147405 (Cook and Vanderhyden 2020, Nat Commun 11:2142), A549 cells with TGFB1",
+   "files": [
+    "GSE147405_A549_TGFB1_TimeCourse_UMI_matrix.csv.gz",
+    "GSE147405_A549_TGFB1_TimeCourse_metadata.csv.gz"
+   ],
+   "series": "the TGFB1 induction series only, five time points 0 h, 8 h, 1 d, 3 d, 7 d (days 0, 1/3, 1, 3, 7); the withdrawal samples are excluded; the labels come from the metadata file"
+  },
+  "renge": {
+   "source": "GEO GSE213069 (Ishikawa et al. 2023), human iPSC CRISPR screen, days 2-5",
+   "files": [
+    "GSE213069_day2.tar.gz",
+    "GSE213069_day3.tar.gz",
+    "GSE213069_day4.tar.gz",
+    "GSE213069_day5.tar.gz",
+    "GSE213069_gRNA_name_list.xlsx"
+   ]
+  }
+ },
+ "downloads": "into <further_time_courses>/data/{emt,renge}/raw/ from GEO (experiments.data.fetch_geo); GEO publishes no checksums: sizes against the server and sha256 recorded",
+ "protocol": "the main design's, unchanged: the same audit (cells per time point, integer check, vocabulary coverage, per-cell corpus check), build and split rules (the authors' released cells minus cells without vocabulary counts, per time point 70 / 10 / 20 %, zero-shot in the shared space, times in days), the same drop rules and thresholds, models, commands (--dataset paper_native_emt / paper_native_renge), learning-rate grid and selection, baselines, PRESCIENT divergence rule, readings and a single read of the test set per study"
+}

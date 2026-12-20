@@ -1,0 +1,24 @@
+{
+ "name": "original-chain-lambda-3",
+ "note": "The earlier LARRY chain (lambda = 3 for round 2; round 0 has no lambda). Paths are relative to the work directory ($CW_WORK); {s} is the training seed.",
+ "space": "s2xeX",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "rows": {
+  "round2": {
+   "label": "round 2 (self-coupling, lambda = 3)",
+   "run": "fate/W/lam/L3/runs/D1-r2/seed{s}",
+   "export": "fate/W/lam/L3/exports/D1-r2-s{s}",
+   "labels": "fate/W/lam/L3/labels/D1-r2-s{s}.npz"
+  },
+  "round0": {
+   "label": "round 0 (population objective)",
+   "run": "fate/W/runs/L-e/seed{s}",
+   "export": "fate/W/exports/L-e-s{s}",
+   "labels": "fate/W/labels/L-e-s{s}.npz"
+  }
+ }
+}

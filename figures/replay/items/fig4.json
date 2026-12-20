@@ -1,0 +1,139 @@
+{
+ "item": "Fig. 4",
+ "page": "fig4.pdf",
+ "output": "out/fig4N/page/fig4N_page_v6.pdf",
+ "steps": [
+  {
+   "script": "replay/background_day2_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig4N/panel_a_page4.R",
+   "env": {
+    "A_GROW": "1.2872",
+    "A_WT": "107.365",
+    "A_NAME": "fig4N_a_page5"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig3R/panel_m4a_v2b.R"
+  },
+  {
+   "script": "replay/copy_inputs.py",
+   "args": [
+    "data/fig3R/fig3a-cells.csv",
+    "data/fig4N_newchain/fig3a-cells.csv"
+   ],
+   "kind": "copy"
+  },
+  {
+   "script": "fig4N/panel_c_page4.R",
+   "env": {
+    "FIG_KEY_BL": "12",
+    "D_RAMP": "fate2",
+    "D_MW": "22.345",
+    "D_MG": "1.5",
+    "D_CORNER": "tl",
+    "D_NAME": "fig4N_c_page4"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig4N/panel_c_page5b.R"
+  },
+  {
+   "script": "replay/fit_width_dry_v1.py",
+   "args": [
+    "fig4N/panel_b_page2.R",
+    "B_BW",
+    "180",
+    "out/fig4N/fig4N_b_bw.json",
+    "--dry",
+    "B_DRY",
+    "--width",
+    "width ([0-9.]+)"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "fig4N/panel_b_page2.R",
+   "env": {
+    "B_NAME": "fig4N_b_page2b"
+   },
+   "kind": "panel",
+   "panel": null,
+   "replaced_by": "fig4N/panel_b_page3.R"
+  },
+  {
+   "script": "fig4N/page_fig4N_v5.py",
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/fig4N/page/fig4N_page_v5"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "fig3R/panel_m4a_v2b.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "common/text_weight_v2.py",
+   "args": [
+    "out/fig3R/panels",
+    "fig3R_m4a_v2b",
+    "--out",
+    "out/fig3R/aligned"
+   ],
+   "kind": "page_export"
+  },
+  {
+   "script": "common/replace_panel.py",
+   "args": [
+    "out/fig4N/page/fig4N_page_v5_aligned_v2.pdf",
+    "a",
+    "out/fig3R/aligned/fig3R_m4a_v2b_w.pdf",
+    "out/fig4N/page/fig4_values.pdf"
+   ],
+   "kind": "in_place",
+   "base": "out/fig4N/page/fig4N_page_v5_aligned_v2.pdf"
+  },
+  {
+   "script": "fig4N/panel_c_page5b.R",
+   "env": {
+    "FIG_KEY_BL": "12",
+    "D_RAMP": "fate2",
+    "D_MW": "22.345",
+    "D_MG": "1.5",
+    "D_BOX": "all331m",
+    "D_NAME": "fig4N_c_page5"
+   },
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "fig4N/panel_b_page3.R",
+   "env": {
+    "B_NAME": "fig4N_b_page3"
+   },
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "replay/make_folders.py",
+   "args": [
+    "review"
+   ],
+   "kind": "export"
+  },
+  {
+   "script": "fig4N/page_fig4N_v6.py",
+   "kind": "in_place",
+   "base": "out/fig4N/page/fig4_values.pdf"
+  }
+ ],
+ "pixel_note": "1,123 pixels differ (0.044 %), at most by 12 levels of 255, all at the edges of 11 of the page's 2,003 vector shapes: bars of panel c (each has its right or its bottom edge 0.004 pt, about 0.001 mm, from the reference's), a rounding difference in the coordinates the R graphics device writes; where such an edge lies on a pixel boundary the bar's rim falls on the next pixel column or row. Panels a and b do not differ, nor the two rasters of panel b (map background and colour key). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate fails. page_fig4N_v6.py writes its checks to a JSON file (out/fig4N/page/fig4N_page_v6_checks.json), which the gate count does not read; the script stops unless all pass. Four gates differ from the scripts' first versions (README, 'Changed gates'): two in panel_a_page4.R about a values.json key added after that panel was drawn, one in panel_c_page4.R and panel_c_page5b.R about an earlier copy of fig3a-cells.csv, and page v5's comparison with the layout of page v3."
+}

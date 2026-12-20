@@ -1,0 +1,49 @@
+{
+ "item": "Extended Data Fig. 4",
+ "page": "edfig4.pdf",
+ "output": "out/edR/page/ed4_page_v3_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "fig2R/export_fig2R.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed4_v2.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/gate_ed4_b_20261122.py",
+   "kind": "gate"
+  },
+  {
+   "script": "edR/panel_ed4_a_v1.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edR/panel_ed4_b_v1.R",
+   "env": {
+    "B_W": "180",
+    "B_NAME": "ed4_b_v1_w180"
+   },
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edR/page_ed_v2.py",
+   "args": [
+    "scripts/edR/spec/ed4_page_v3.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edR/page/ed4_page_v3"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "708 pixels differ by one level of 255 at the edges of labels (font rasterisation). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails."
+}

@@ -1,0 +1,43 @@
+{
+ "item": "Extended Data Fig. 1",
+ "page": "edfig1.pdf",
+ "output": "out/edR/page/ed1_page_v3_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "edR/export_ed1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/panel_ed1_a_v1b.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edR/panel_ed1_b_v1b.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edR/panel_ed1_c_v2b.R",
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "edR/page_ed_v2.py",
+   "args": [
+    "scripts/specs/edR/ed1_page_v3.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/svg2pdf_aligned_v2.py",
+   "args": [
+    "out/edR/page/ed1_page_v3.svg",
+    "out/edR/page/ed1_page_v3_aligned_v2.pdf"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "516 pixels differ (0.015 %), at most by 14 levels of 255, all inside the boxes of 55 of the page's 551 vector shapes: the square markers of panels a, b and c (Gaussian reconstruction, filled, and count VAE, open), which have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes. Where such an edge lies on a pixel boundary its 0.5-pt rim falls on the next pixel row or column. No text, line or other mark differs; the page holds no rasters. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "One row fails without stopping: the layout check 'white space over 5 mm within the journal's quartiles' on the page (44.4 %, above the upper quartile of 39.2 %). No value gate fails."
+}

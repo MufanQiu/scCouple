@@ -1,0 +1,58 @@
+{
+ "item": "Extended Data Fig. 3",
+ "page": "edfig3.pdf",
+ "output": "out/edN/page/edfig3_v4_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "fig2R/export_fig2R.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed2.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/panel_ed2_a_v2c.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edN/panel_ed2_b_v2.R",
+   "env": {
+    "B_W": "78",
+    "BAND_PH": "19.2"
+   },
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edN/panel_ed2_c_v1f.R",
+   "env": {
+    "C_W": "99.998"
+   },
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "edR/panel_ed2_d_v1c.R",
+   "kind": "panel",
+   "panel": "d"
+  },
+  {
+   "script": "edN/page_edN_v2.py",
+   "args": [
+    "scripts/edN/edfig3_v4.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edN/page/edfig3_v4"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "608 pixels differ (0.02 %), all inside the boxes of 129 of the page's 741 vector shapes that have one edge 0.004 pt (about 0.001 mm) from the reference's, a rounding difference in the coordinates the R graphics device writes: tiles of panels a and d (211 and 205 pixels, at most 7 levels of 255) and the markers on the lines of panel b (192 pixels, 48 of them by 9 to 12 levels). Where such an edge lies on a pixel boundary its anti-aliased edge or 0.5-pt rim falls on the next pixel row or column. Panel c and all text do not differ; the page's one raster (the key ramp of a) is the same as the reference's. Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "No gate row fails."
+}

@@ -1,0 +1,46 @@
+{
+ "item": "Extended Data Fig. 5",
+ "page": "edfig5.pdf",
+ "output": "out/edN/page/edfig5_v3_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "edR/export_ed5.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/export_ed5_seeds.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/panel_ed5_a_v1b.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edN/panel_ed5_b_v1c.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edN/panel_ed5_c_fr3.R",
+   "kind": "panel",
+   "panel": "c"
+  },
+  {
+   "script": "edN/page_edN_v2.py",
+   "args": [
+    "scripts/edN/edfig5_v3.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edN/page/edfig5_v3"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools.",
+ "gate_note": "One row fails without stopping: the page layout check 'white space over 5 mm within the journal's quartiles' (43.1 %, edfig5_v3_checks.csv). No value gate fails."
+}

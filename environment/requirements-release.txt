@@ -1,0 +1,20 @@
+# Packages the release tools add to the run environment: downloading the released files (huggingface_hub), reading the
+# released weights (safetensors) and writing the Source Data files (openpyxl). None of them is imported by the model or
+# the training code, so they do not change any computation. Install after one of the lock files (ENVIRONMENT.md).
+huggingface_hub==2.4.0
+safetensors==0.7.0
+openpyxl==3.1.4
+# Their dependencies as resolved on top of the CPU lock file. huggingface_hub 2.4.0 needs click>=8.4.2 and httpx2 needs
+# idna>=3.18, so installing this file moves click from 8.3.2 to 8.5.1 and idna from 3.11 to 3.20; neither package is
+# used by the model, the training or the scoring code.
+click==8.5.1
+idna==3.20
+et-xmlfile==2.0.0
+hf-xet==1.8.0
+httpcore2==2.14.0
+httpx2==2.14.0
+truststore==0.10.5
+# Read only by experiments/data/fetch_pretraining_corpus.py, for TOME's Seurat objects of the pretraining corpus; no
+# model, training or scoring code imports them. Resolved on top of the CPU lock file they move no pin.
+rdata==0.11.2
+xarray==2025.6.1

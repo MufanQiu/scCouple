@@ -1,0 +1,11 @@
+{
+ "question": "is the frozen pretrained generator with an output adapter still better (lower energy distance; MMD^2 secondary) than the frozen random generator with an output adapter when the adapter budget grows from 6,000 to 12,000 and 24,000 updates, and by how much does the gap shrink?",
+ "post_hoc": "Post hoc robustness check of the frozen-backbone output-adapter reading, decided after that reading was seen (its selected updates fall late in the 6,000-update budget). It does not replace the main reading.",
+ "read_by": "experiments.forecasting.output_adapter_budget readings --plan <this file>: post_hoc is copied into readings.json and values.json, the sha256 is recorded as plan_sha256",
+ "budgets": [
+  6000,
+  12000,
+  24000
+ ],
+ "schedule": "warm-up then cosine over the whole budget U (warm-up 5 % of U, learning rate 0 at U): every budget is its own run with its own schedule"
+}

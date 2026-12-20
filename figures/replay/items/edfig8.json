@@ -1,0 +1,53 @@
+{
+ "item": "Extended Data Fig. 8",
+ "page": "edfig8.pdf",
+ "output": "out/edN/page/edfig8_v4_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "replay/copy_inputs.py",
+   "args": [
+    "data/fig4A",
+    "data/fig5N_newchain/fig4A"
+   ],
+   "kind": "copy"
+  },
+  {
+   "script": "edN/copy_edN_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "fig5N/export_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/export_ed7_newchain_v1.py",
+   "kind": "export"
+  },
+  {
+   "script": "edN/panel_ed7_a_nc1.R",
+   "kind": "panel",
+   "panel": "a"
+  },
+  {
+   "script": "edN/panel_fr_ed8_b_nc1.R",
+   "kind": "panel",
+   "panel": "b"
+  },
+  {
+   "script": "edN/page_edN_v2.py",
+   "args": [
+    "scripts/edN/edfig8_v4.json"
+   ],
+   "kind": "page"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edN/page/edfig8_v4"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "46 pixels differ, at most by 10 levels, at the edges of marks in panel a (rasterisation). Counted with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers give other counts.",
+ "gate_note": "One row fails without stopping: the layout check 'white space within the journal's quartiles' on the page of panels a and b (20.7 %). No value gate fails."
+}

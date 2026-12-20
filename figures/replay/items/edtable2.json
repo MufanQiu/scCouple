@@ -1,0 +1,24 @@
+{
+ "item": "Extended Data Table 2",
+ "page": "edtable2.pdf",
+ "output": "out/edR/panels/edt2_v1d_w_aligned_v2.pdf",
+ "steps": [
+  {
+   "script": "edR/export_edt2_v1d.py",
+   "kind": "export"
+  },
+  {
+   "script": "edR/table_edt2_v1d.R",
+   "kind": "panel"
+  },
+  {
+   "script": "common/export_newchain_20261113.py",
+   "args": [
+    "out/edR/panels/edt2_v1d_w"
+   ],
+   "kind": "page_export"
+  }
+ ],
+ "pixel_note": "No pixel differs with MuPDF 1.28.2 (PyMuPDF 1.28.2) at 300 dpi; other renderers can count differing pixels at the edges of marks and glyphs, since the two files are written by different runs of the tools.",
+ "gate_note": "No row fails. One row of edt2_newchain/table1_v1d_checks.csv reads 'skipped': the comparison with the table of an earlier set of results, which a replay cannot draw from values.json."
+}
