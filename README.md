@@ -1,7 +1,6 @@
 # scCouple
 
-Code for the paper *Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative
-model*.
+Code for the paper *scCouple predicts single-cell fate bias from unpaired snapshots*.
 
 scCouple learns where each cell goes from unpaired single-cell snapshots. Single-cell sequencing destroys the cells it
 measures, so a time course records populations, not the path of any one cell; a model that only matches later

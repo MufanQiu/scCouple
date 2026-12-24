@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+title: "scCouple predicts single-cell fate bias from unpaired snapshots"
 message: "If you use this software, please cite the paper below."
 type: software
 authors:
@@ -34,7 +34,7 @@ repository-code: "https://github.com/MufanQiu/scCouple"
 license: MIT
 preferred-citation:
   type: article
-  title: "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+  title: "scCouple predicts single-cell fate bias from unpaired snapshots"
   year: 2026
   authors:
     - given-names: Mufan

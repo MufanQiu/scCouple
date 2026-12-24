@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "sccouple"
 version = "1.0.0"
-description = "Learning each cell's fate from unpaired single-cell snapshots with a self-coupled generative model"
+description = "scCouple predicts single-cell fate bias from unpaired snapshots"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
